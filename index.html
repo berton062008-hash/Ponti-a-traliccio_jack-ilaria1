@@ -110,7 +110,7 @@
 <body class="antialiased selection:bg-skyLight selection:text-ink">
 
   <!-- =========================================================
-1. HEADER MINIMALE
+       1. HEADER MINIMALE
   ========================================================== -->
   <header class="sticky top-0 z-50 bg-bgMain/95 backdrop-blur-md border-b border-skyBorder">
     <!-- Barra di avanzamento lettura -->
@@ -130,9 +130,9 @@
       <nav class="hidden md:flex items-center gap-6 text-sm text-inkMuted">
         <a href="#basi" class="hover:text-skyDark transition-colors">Le basi</a>
         <a href="#ponti" class="hover:text-skyDark transition-colors">I 5 ponti</a>
+        <a href="#arte" class="hover:text-skyDark transition-colors">Storia dell'arte</a>
         <a href="#storia" class="hover:text-skyDark transition-colors">Storia e materiali</a>
         <a href="#funziona" class="hover:text-skyDark transition-colors">Come funzionano</a>
-        <a href="#arte" class="hover:text-skyDark transition-colors">Storia dell'arte</a>
         <a href="#fonti" class="hover:text-skyDark transition-colors">Fonti</a>
       </nav>
 
@@ -148,9 +148,9 @@
     <div id="mobileNav" class="hidden md:hidden bg-white border-b border-skyBorder px-4 py-3 space-y-2 text-sm">
       <a href="#basi" class="block py-1 hover:text-skyDark">Le basi</a>
       <a href="#ponti" class="block py-1 hover:text-skyDark">I 5 ponti</a>
+      <a href="#arte" class="block py-1 hover:text-skyDark">Storia dell'arte</a>
       <a href="#storia" class="block py-1 hover:text-skyDark">Storia e materiali</a>
       <a href="#funziona" class="block py-1 hover:text-skyDark">Come funzionano</a>
-      <a href="#arte" class="block py-1 hover:text-skyDark">Storia dell'arte</a>
       <a href="#fonti" class="block py-1 hover:text-skyDark">Fonti</a>
     </div>
   </header>
@@ -160,7 +160,7 @@
   </a>
 
   <!-- =========================================================
-2. HERO
+       2. HERO
   ========================================================== -->
   <section id="hero" class="bg-skySoft border-b border-skyBorder py-14 sm:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
@@ -202,7 +202,7 @@
   </section>
 
   <!-- =========================================================
-3. LE BASI (PREREQUISITI DIDATTICI)
+       3. LE BASI (PREREQUISITI DIDATTICI)
   ========================================================== -->
   <section id="basi" class="py-14 sm:py-16 bg-white border-b border-skyBorder">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
@@ -408,7 +408,7 @@
   </section>
 
   <!-- =========================================================
-4. TIMELINE E INDICE DEI 5 PONTI (#ponti)
+       4. TIMELINE E INDICE DEI 5 PONTI (#ponti)
   ========================================================== -->
   <section id="ponti" class="py-14 sm:py-16 bg-bgMain border-b border-skyBorder">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
@@ -480,331 +480,393 @@
   </section>
 
   <!-- =========================================================
-5. SCHEDE DEI 5 PONTI CON HOTSPOT E FISARMONICHE
+       5. SCHEDE DEI 5 PONTI CON HOTSPOT E FISARMONICHE
   ========================================================== -->
   <section id="schede" class="py-14 sm:py-16 bg-white border-b border-skyBorder">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10" id="bridgeCardsContainer"></div>
   </section>
 
   <!-- =========================================================
-6. STORIA E MATERIALI (#storia)
-  ========================================================== -->
-  <section id="storia" class="py-14 sm:py-16 bg-bgMain border-b border-skyBorder">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-14">
-      <div>
-        <p class="font-mono text-xs uppercase tracking-wide text-skyDark mb-1">Contesto storico</p>
-        <h2 class="text-2xl sm:text-3xl font-bold text-ink mb-6 tracking-tight">Dalla pietra all'acciaio</h2>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
-          <div class="bg-white p-4 rounded-lg border border-skyBorder">
-            <div class="font-semibold text-sm text-skyDark">Età romana</div>
-            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Archi a tutto sesto in pietra e malta: lavorano solo a compressione.</p>
-          </div>
-          <div class="bg-white p-4 rounded-lg border border-skyBorder">
-            <div class="font-semibold text-sm text-skyDark">Medioevo</div>
-            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Ponti in muratura con spalle spesse per reggere la spinta laterale degli archi.</p>
-          </div>
-          <div class="bg-white p-4 rounded-lg border border-skyBorder">
-            <div class="font-mono font-semibold text-sm text-skyDark">1779</div>
-            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Con l'Iron Bridge si usa per la prima volta la ghisa fusa per un intero ponte.</p>
-          </div>
-          <div class="bg-white p-4 rounded-lg border border-skyBorder">
-            <div class="font-semibold text-sm text-skyDark">XIX secolo</div>
-            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Si diffonde il ferro battuto (più tenace in trazione) per rispondere alle nuove ferrovie.</p>
-          </div>
-          <div class="bg-white p-4 rounded-lg border border-skyBorder">
-            <div class="font-semibold text-sm text-skyDark">Fine XIX secolo</div>
-            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">L'acciaio industriale permette campate molto lunghe e tralicci più leggeri.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Rivoluzione industriale -->
-      <div class="bg-skySoft rounded-lg border border-skyBorder p-6 sm:p-7 space-y-5">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-          <div>
-            <p class="font-mono text-xs uppercase tracking-wide text-skyDark">Rivoluzione industriale</p>
-            <h3 class="text-xl sm:text-2xl font-bold text-ink mt-0.5">Perché nascono i ponti metallici</h3>
-          </div>
-          <span class="font-mono text-3xl font-bold text-skyDark/30">1779</span>
-        </div>
-        <div class="grid md:grid-cols-3 gap-4">
-          <div class="bg-white p-4 rounded-md border border-skyBorder">
-            <h4 class="font-semibold text-sm text-ink">Siderurgia</h4>
-            <p class="text-xs text-inkMuted mt-1 leading-relaxed">Gli altiforni a coke abbassano i costi e aumentano la produzione di ghisa, poi di ferro e acciaio.</p>
-          </div>
-          <div class="bg-white p-4 rounded-md border border-skyBorder">
-            <h4 class="font-semibold text-sm text-ink">Ferrovie e carichi mobili</h4>
-            <p class="text-xs text-inkMuted mt-1 leading-relaxed">Le locomotive pesanti e veloci richiedono campate ampie, rigide e rapide da montare anche in serie.</p>
-          </div>
-          <div class="bg-white p-4 rounded-md border border-skyBorder">
-            <h4 class="font-semibold text-sm text-ink">Calcolo strutturale</h4>
-            <p class="text-xs text-inkMuted mt-1 leading-relaxed">La statica grafica e la teoria delle travature consentono di dimensionare le aste riducendo il peso proprio.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tabella comparativa dei materiali -->
-      <div class="bg-white rounded-lg border border-skyBorder overflow-hidden">
-        <div class="px-5 py-4 border-b border-skyBorder bg-skySoft/50">
-          <h3 class="font-semibold text-base text-ink">Ghisa, ferro battuto e acciaio a confronto</h3>
-        </div>
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr class="border-b border-skyBorder bg-bgMain text-inkMuted font-mono text-xs">
-                <th class="py-3 px-4">Materiale</th>
-                <th class="py-3 px-4">Tenore di carbonio</th>
-                <th class="py-3 px-4">Compressione</th>
-                <th class="py-3 px-4">Trazione</th>
-                <th class="py-3 px-4">Impiego tipico</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-skyBorder/60 text-inkMuted">
-              <tr>
-                <td class="py-3 px-4 font-semibold text-ink">Ghisa fusa</td>
-                <td class="py-3 px-4 font-mono">~2% – 4%</td>
-                <td class="py-3 px-4 text-compBlue font-medium">Molto buona</td>
-                <td class="py-3 px-4 text-tensRed font-medium">Fragile / scarsa</td>
-                <td class="py-3 px-4">Archi compressi e elementi gettati in forma (es. Iron Bridge, 1779)</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold text-ink">Ferro battuto</td>
-                <td class="py-3 px-4 font-mono">&lt; 0,08%</td>
-                <td class="py-3 px-4">Buona (se controventato)</td>
-                <td class="py-3 px-4 text-skyDark font-medium">Buona e duttile</td>
-                <td class="py-3 px-4">Tralicci, tiranti e chiodature del XIX secolo (es. Bollman, San Michele)</td>
-              </tr>
-              <tr>
-                <td class="py-3 px-4 font-semibold text-ink">Acciaio strutturale</td>
-                <td class="py-3 px-4 font-mono">~0,1% – 0,3%</td>
-                <td class="py-3 px-4 text-compBlue font-medium">Elevata</td>
-                <td class="py-3 px-4 text-skyDark font-medium">Elevata e tenace</td>
-                <td class="py-3 px-4">Grandi luci, sbalzi e archi ferroviari (es. Forth Bridge, Hell Gate)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-7. COME FUNZIONANO (#funziona)
-  ========================================================== -->
-  <section id="funziona" class="py-14 sm:py-16 bg-white border-b border-skyBorder">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
-      <div class="max-w-2xl">
-        <p class="font-mono text-xs uppercase tracking-wide text-skyDark mb-1">Meccanica delle strutture</p>
-        <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Come funzionano i ponti a traliccio</h2>
-        <p class="text-sm text-inkMuted mt-1.5 leading-relaxed">
-          Sposta il carico lungo l'impalcato, regola l'intensità del peso e clicca sulle singole aste per osservare come cambiano compressione (blu) e trazione (rosso).
-        </p>
-      </div>
-
-      <div class="bg-bgMain border border-skyBorder rounded-lg p-5 sm:p-6 space-y-5">
-        <div class="grid sm:grid-cols-2 gap-5">
-          <div class="space-y-1.5">
-            <div class="flex justify-between text-xs font-mono">
-              <label for="loadPosSlider" class="text-ink font-medium">Posizione del carico</label>
-              <span id="loadPosLabel" class="text-skyDark font-semibold">Centro campata (50%)</span>
-            </div>
-            <input id="loadPosSlider" type="range" min="15" max="85" step="5" value="50" class="w-full cursor-pointer" />
-          </div>
-          <div class="space-y-1.5">
-            <div class="flex justify-between text-xs font-mono">
-              <label for="loadMagSlider" class="text-ink font-medium">Intensità del carico (P)</label>
-              <span id="loadMagLabel" class="text-skyDark font-semibold">100 kN</span>
-            </div>
-            <input id="loadMagSlider" type="range" min="20" max="200" step="10" value="100" class="w-full cursor-pointer" />
-          </div>
-        </div>
-
-        <div class="w-full overflow-x-auto bg-white rounded-lg border border-skyBorder p-3">
-          <svg id="trussSimSvg" viewBox="0 0 920 300" class="w-full h-auto min-w-[640px]" role="img" aria-label="Simulatore interattivo delle forze in un ponte a traliccio">
-            <rect x="0" y="0" width="920" height="300" rx="10" fill="#F8FAFC" />
-
-            <!-- Spalle e appoggi -->
-            <rect x="40" y="210" width="90" height="60" fill="#CBD5E1" stroke="#334155" stroke-width="1.5" />
-            <rect x="790" y="210" width="90" height="60" fill="#CBD5E1" stroke="#334155" stroke-width="1.5" />
-            <polygon points="130,196 118,210 142,210" fill="#2C5E85" />
-            <circle cx="790" cy="203" r="7" fill="#2C5E85" />
-
-            <!-- Aste del traliccio (4 campate: x = 130, 295, 460, 625, 790; y top = 110, y bot = 196) -->
-            <!-- Corrente superiore -->
-            <line id="m-top-0" class="truss-member" x1="130" y1="110" x2="295" y2="110" stroke="#2563EB" stroke-width="7" data-name="Corrente superiore (campata 1)" />
-            <line id="m-top-1" class="truss-member" x1="295" y1="110" x2="460" y2="110" stroke="#2563EB" stroke-width="7" data-name="Corrente superiore (campata 2)" />
-            <line id="m-top-2" class="truss-member" x1="460" y1="110" x2="625" y2="110" stroke="#2563EB" stroke-width="7" data-name="Corrente superiore (campata 3)" />
-            <line id="m-top-3" class="truss-member" x1="625" y1="110" x2="790" y2="110" stroke="#2563EB" stroke-width="7" data-name="Corrente superiore (campata 4)" />
-
-            <!-- Corrente inferiore -->
-            <line id="m-bot-0" class="truss-member" x1="130" y1="196" x2="295" y2="196" stroke="#C84B31" stroke-width="7" data-name="Corrente inferiore (campata 1)" />
-            <line id="m-bot-1" class="truss-member" x1="295" y1="196" x2="460" y2="196" stroke="#C84B31" stroke-width="7" data-name="Corrente inferiore (campata 2)" />
-            <line id="m-bot-2" class="truss-member" x1="460" y1="196" x2="625" y2="196" stroke="#C84B31" stroke-width="7" data-name="Corrente inferiore (campata 3)" />
-            <line id="m-bot-3" class="truss-member" x1="625" y1="196" x2="790" y2="196" stroke="#C84B31" stroke-width="7" data-name="Corrente inferiore (campata 4)" />
-
-            <!-- Montanti -->
-            <line id="m-v-0" class="truss-member" x1="130" y1="110" x2="130" y2="196" stroke="#2563EB" stroke-width="5" data-name="Montante sinistro" />
-            <line id="m-v-1" class="truss-member" x1="295" y1="110" x2="295" y2="196" stroke="#C84B31" stroke-width="5" data-name="Montante 2" />
-            <line id="m-v-2" class="truss-member" x1="460" y1="110" x2="460" y2="196" stroke="#C84B31" stroke-width="5" data-name="Montante centrale" />
-            <line id="m-v-3" class="truss-member" x1="625" y1="110" x2="625" y2="196" stroke="#C84B31" stroke-width="5" data-name="Montante 4" />
-            <line id="m-v-4" class="truss-member" x1="790" y1="110" x2="790" y2="196" stroke="#2563EB" stroke-width="5" data-name="Montante destro" />
-
-            <!-- Diagonali (tipo Pratt: scendono verso il centro) -->
-            <line id="m-d-0" class="truss-member" x1="130" y1="110" x2="295" y2="196" stroke="#C84B31" stroke-width="4.5" data-name="Diagonale 1" />
-            <line id="m-d-1" class="truss-member" x1="295" y1="110" x2="460" y2="196" stroke="#C84B31" stroke-width="4.5" data-name="Diagonale 2" />
-            <line id="m-d-2" class="truss-member" x1="625" y1="110" x2="460" y2="196" stroke="#C84B31" stroke-width="4.5" data-name="Diagonale 3" />
-            <line id="m-d-3" class="truss-member" x1="790" y1="110" x2="625" y2="196" stroke="#C84B31" stroke-width="4.5" data-name="Diagonale 4" />
-
-            <!-- Nodi -->
-            <g fill="#FFFFFF" stroke="#1E293B" stroke-width="2">
-              <circle cx="130" cy="110" r="5" /><circle cx="295" cy="110" r="5" /><circle cx="460" cy="110" r="5" /><circle cx="625" cy="110" r="5" /><circle cx="790" cy="110" r="5" />
-              <circle cx="130" cy="196" r="5" /><circle cx="295" cy="196" r="5" /><circle cx="460" cy="196" r="5" /><circle cx="625" cy="196" r="5" /><circle cx="790" cy="196" r="5" />
-            </g>
-
-            <!-- Freccia carico mobile -->
-            <g id="loadArrowGroup" transform="translate(460, 0)">
-              <rect x="-38" y="34" width="76" height="22" rx="4" fill="#1E293B" />
-              <text id="loadArrowText" x="0" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#FFFFFF">100 kN</text>
-              <line x1="0" y1="56" x2="0" y2="96" stroke="#1E293B" stroke-width="3.5" />
-              <polygon points="0,104 -7,92 7,92" fill="#1E293B" />
-            </g>
-          </svg>
-        </div>
-
-        <div id="memberInfoBox" class="bg-skySoft border border-skyBorder rounded-md p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm">
-          <div>
-            <span class="font-mono text-skyDark font-semibold">ASTA SELEZIONATA:</span>
-            <strong id="selectedMemberName" class="text-ink ml-1">Corrente superiore (campata 2)</strong>
-          </div>
-          <div id="selectedMemberState" class="font-mono text-xs text-inkMuted">
-            Clicca su un'asta del traliccio per leggerne il comportamento.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-8. STORIA DELL'ARTE (#arte)
+       6. STORIA DELL'ARTE E CRITICA (#arte)
   ========================================================== -->
   <section id="arte" class="py-14 sm:py-16 bg-bgMain border-b border-skyBorder">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
-      <div class="max-w-2xl">
-        <p class="font-mono text-xs uppercase tracking-wide text-skyDark mb-1">Dibattito culturale</p>
-        <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Storia dell'arte: "architettura" o "ingegneria"?</h2>
-        <p class="text-sm text-inkMuted mt-1.5 leading-relaxed">
-          Nell'Ottocento l'introduzione del ferro e dell'acciaio mise in crisi l'idea tradizionale di monumento in pietra o muratura rivestita.
+      <div>
+        <p class="font-mono text-xs uppercase tracking-wide text-skyDark mb-1">Architettura e storia dell'arte</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Quando la struttura diventa forma architettonica</h2>
+        <p class="text-sm text-inkMuted mt-1.5 max-w-3xl leading-relaxed">
+          Fino al Settecento la forma dei ponti era nascosta dietro cornici, rivestimenti in pietra e decorazioni classiche. Nell'Ottocento nasce una nuova estetica legata alla tecnica: la bellezza deriva dal modo ordinato e leggibile in cui sono disposte le parti portanti.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-4 mt-6">
+          <div class="bg-white p-5 rounded-lg border border-skyBorder">
+            <h3 class="font-semibold text-sm text-ink">Simmetria</h3>
+            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Le due metà del ponte si bilanciano attorno al centro, rendendo immediato l'equilibrio visivo.</p>
+          </div>
+          <div class="bg-white p-5 rounded-lg border border-skyBorder">
+            <h3 class="font-semibold text-sm text-ink">Proporzione</h3>
+            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Altezza degli archi e ampiezza delle maglie derivano dal calcolo strutturale, non da ornamenti applicati.</p>
+          </div>
+          <div class="bg-white p-5 rounded-lg border border-skyBorder">
+            <h3 class="font-semibold text-sm text-ink">Ritmo geometrico</h3>
+            <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">Ripetere lo stesso triangolo o modulo metallico crea una sequenza regolare simile a una facciata ordinata.</p>
+          </div>
+        </div>
+
+        <div class="mt-6 bg-white rounded-lg border border-skyBorder overflow-hidden grid md:grid-cols-12 items-center">
+          <div class="md:col-span-5">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Eiffel_Tower%2C_construction_view_in_1889_of_the_girders_of_the_first_story.jpg"
+              alt="Costruzione della Torre Eiffel (1889)"
+              class="w-full h-60 md:h-68 object-cover"
+              onerror="this.src='https://placehold.co/800x600/EEF5FA/2C5E85?text=Torre+Eiffel+1889'"
+            />
+          </div>
+          <div class="md:col-span-7 p-6 space-y-2">
+            <span class="font-mono text-xs text-skyDark font-medium">Torre Eiffel, Parigi (1889) · Wikimedia Commons</span>
+            <p class="text-sm text-inkMuted leading-relaxed">
+              Costruita dall'impresa di Gustave Eiffel per l'Esposizione universale del 1889 (lo stesso anno del Ponte San Michele in Italia), la torre lascia completamente scoperto il reticolo in ferro puddellato. Dimostra che anche un'opera calcolata dagli ingegneri può essere percepita come monumento e architettura urbana.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Il dibattito sul ferro -->
+      <div>
+        <h3 class="text-xl sm:text-2xl font-bold text-ink mb-2">Il dibattito ottocentesco sull'uso del ferro</h3>
+        <p class="text-sm text-inkMuted mb-6 max-w-3xl">
+          L'arrivo delle strutture metalliche nelle città europee divise critici e architetti tra chi difendeva la tradizione artigianale della pietra e chi vedeva nel ferro la logica prosecuzione della storia dell'architettura.
+        </p>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div class="bg-white rounded-lg border border-skyBorder overflow-hidden flex flex-col">
+            <div class="w-full aspect-[4/3] bg-skySoft overflow-hidden">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Millais_Ruskin.jpg/1280px-Millais_Ruskin.jpg"
+                alt="John Ruskin"
+                class="w-full h-full object-cover object-[50%_18%]"
+                onerror="this.src='https://placehold.co/800x600/EEF5FA/2C5E85?text=John+Ruskin'"
+              />
+            </div>
+            <div class="p-5 space-y-3 flex-1 flex flex-col">
+              <div>
+                <h4 class="font-bold text-base text-ink">John Ruskin (1819–1900)</h4>
+                <p class="text-xs text-inkMuted">Critico d'arte e saggista inglese · Wikimedia Commons</p>
+              </div>
+              <p class="text-sm text-ink leading-relaxed">
+                Era contrario a considerare il ferro un materiale architettonico nobile: ne criticava l'aspetto ripetitivo e la produzione in fabbrica.
+              </p>
+              <div class="accordion-item bg-skySoft border border-skyBorder rounded-md mt-auto">
+                <button type="button" onclick="toggleAccordion(this)" class="w-full px-3.5 py-2.5 flex items-center justify-between text-left text-xs font-medium text-skyDark">
+                  <span>Approfondisci la posizione di Ruskin</span>
+                  <span class="accordion-icon w-5 h-5 rounded bg-white text-skyDark flex items-center justify-center text-sm leading-none">+</span>
+                </button>
+                <div class="accordion-content">
+                  <p class="text-xs text-inkMuted pt-1 leading-relaxed">
+                    Ne <em>Le sette lampade dell'architettura</em> (1849), Ruskin sostiene che la vera architettura nasca dal lavoro manuale dell'artigiano sulla pietra e sul legno. Per lui la produzione industriale in serie toglieva umanità e calore agli edifici.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg border border-skyBorder overflow-hidden flex flex-col">
+            <div class="w-full aspect-[4/3] bg-skySoft overflow-hidden">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Viollet-le-Duc_Dujardin_%26_Reutlinger.png"
+                alt="Eugène Viollet-le-Duc"
+                class="w-full h-full object-cover object-[50%_15%]"
+                onerror="this.src='https://placehold.co/800x600/EEF5FA/2C5E85?text=Viollet-le-Duc'"
+              />
+            </div>
+            <div class="p-5 space-y-3 flex-1 flex flex-col">
+              <div>
+                <h4 class="font-bold text-base text-ink">Eugène Viollet-le-Duc (1814–1879)</h4>
+                <p class="text-xs text-inkMuted">Architetto e teorico francese · Wikimedia Commons</p>
+              </div>
+              <p class="text-sm text-ink leading-relaxed">
+                Promuoveva l'uso sincero dei nuovi materiali industriali, sostenendo che ogni epoca dovesse progettare secondo le proprie conoscenze tecniche.
+              </p>
+              <div class="accordion-item bg-skySoft border border-skyBorder rounded-md mt-auto">
+                <button type="button" onclick="toggleAccordion(this)" class="w-full px-3.5 py-2.5 flex items-center justify-between text-left text-xs font-medium text-skyDark">
+                  <span>Approfondisci la posizione di Viollet-le-Duc</span>
+                  <span class="accordion-icon w-5 h-5 rounded bg-white text-skyDark flex items-center justify-center text-sm leading-none">+</span>
+                </button>
+                <div class="accordion-content">
+                  <p class="text-xs text-inkMuted pt-1 leading-relaxed">
+                    Nei suoi <em>Entretiens sur l'architecture</em> (1863–1872), Viollet-le-Duc paragona la logica del ferro a quella del gotico: così come gli archi rampanti in pietra rendevano visibile il percorso dei pesi, le aste metalliche dovevano restare a vista e non essere camuffate da stucchi o colonne finte.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- I ponti di ferro nella pittura e nell'architettura moderna -->
+      <div class="bg-skySoft border border-skyBorder rounded-lg p-6 sm:p-7 space-y-5">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-wide text-skyDark">Sguardo sull'arte</p>
+          <h3 class="text-xl sm:text-2xl font-bold text-ink mt-0.5">Come i pittori e gli architetti hanno visto il ferro</h3>
+          <p class="text-sm text-inkMuted mt-1.5 max-w-3xl leading-relaxed">
+            L'arrivo dei ponti metallici e delle grandi stazioni non ha cambiato solo il modo di viaggiare, ma ha dato nuovi soggetti e nuove idee a tutta l'arte tra Ottocento e Novecento.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-4">
+          <div class="bg-white rounded-md border border-skyBorder overflow-hidden flex flex-col">
+            <div class="w-full aspect-[4/3] bg-skySoft overflow-hidden">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_The_Gare_Saint-Lazare,_Arrival_of_a_Train.jpg?width=800"
+                alt="Claude Monet, La Gare Saint-Lazare (1877)"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x600/EEF5FA/2C5E85?text=La+Gare+Saint-Lazare+(Monet,+1877)'"
+              />
+            </div>
+            <div class="p-4 space-y-1.5 flex-1">
+              <span class="font-mono text-[11px] font-semibold text-skyDark">Impressionismo</span>
+              <h4 class="font-bold text-sm text-ink">La luce tra il ferro e il vapore</h4>
+              <p class="text-xs text-inkMuted leading-relaxed">
+                Pittori come <strong>Claude Monet</strong> (ad esempio con la <em>Gare Saint-Lazare</em>, 1877) smettono di dipingere solo campagne e miti: mettono al centro il ferro, i treni e il fumo, mostrando come la luce filtri attraverso le travi metalliche.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-md border border-skyBorder overflow-hidden flex flex-col">
+            <div class="w-full aspect-[4/3] bg-skySoft overflow-hidden">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_bridge_by_stella.jpg?width=800"
+                alt="Joseph Stella, Brooklyn Bridge (1919–1920)"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x600/EEF5FA/2C5E85?text=Brooklyn+Bridge+(Joseph+Stella)'"
+              />
+            </div>
+            <div class="p-4 space-y-1.5 flex-1">
+              <span class="font-mono text-[11px] font-semibold text-skyDark">Futurismo e Avanguardie</span>
+              <h4 class="font-bold text-sm text-ink">Il fascino della velocità</h4>
+              <p class="text-xs text-inkMuted leading-relaxed">
+                All'inizio del Novecento i ponti in acciaio diventano simboli di progresso, energia e movimento. Le linee diagonali dei cavi e dei tralicci ispirano dipinti dinamici come il <em>Brooklyn Bridge</em> di Joseph Stella.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-md border border-skyBorder overflow-hidden flex flex-col">
+            <div class="w-full aspect-[4/3] bg-skySoft overflow-hidden">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Centre_Pompidou_as_seen_from_Notre_Dame_cathedral_in_Paris.jpg?width=800"
+                alt="Centre Pompidou a Parigi"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x600/EEF5FA/2C5E85?text=Centre+Pompidou,+Parigi'"
+              />
+            </div>
+            <div class="p-4 space-y-1.5 flex-1">
+              <span class="font-mono text-[11px] font-semibold text-skyDark">Architettura moderna</span>
+              <h4 class="font-bold text-sm text-ink">La "sincerità" della struttura</h4>
+              <p class="text-xs text-inkMuted leading-relaxed">
+                L'idea di lasciare il metallo a vista passa dai ponti ai palazzi e ai musei (come il <em>Centre Pompidou</em> di Parigi): la struttura non si nasconde più dietro muri decorati, ma diventa essa stessa l'aspetto dell'edificio.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. STORIA E MATERIALI (#storia)
+  ========================================================== -->
+  <section id="storia" class="py-14 sm:py-16 bg-white border-b border-skyBorder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-wide text-skyDark mb-1">Storia e materiali</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Dalla ghisa all'acciaio</h2>
+        <p class="text-sm text-inkMuted mt-1.5 max-w-3xl leading-relaxed">
+          La scelta del materiale determina come il ponte reagisce a trazione e compressione. Dal 1779 a fine Ottocento l'evoluzione della siderurgia ha reso possibili luci sempre maggiori.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-5">
-        <div class="bg-white border border-skyBorder rounded-lg p-6 space-y-2.5">
-          <span class="font-mono text-xs uppercase text-inkMuted">Critica tradizionalista</span>
-          <h3 class="text-lg font-bold text-ink">La resistenza al "ferro nudo"</h3>
-          <p class="text-sm text-inkMuted leading-relaxed">
-            Molti accademici e scrittori (come John Ruskin in Inghilterra) giudicavano il metallo freddo, industriale e privo di quel valore simbolico e plastico che apparteneva all'architettura storica.
-          </p>
+      <!-- Tipologie di traliccio -->
+      <div id="funziona" class="bg-bgMain rounded-lg border border-skyBorder p-6 space-y-5">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <span class="font-mono text-[11px] uppercase text-skyDark font-semibold">Tipologie di traliccio</span>
+            <h3 class="text-xl font-bold text-ink mt-0.5">Aste, nodi e triangoli</h3>
+            <p class="text-xs text-inkMuted mt-0.5">Corrente superiore e inferiore · diagonali · nodi · montanti</p>
+          </div>
+          <button onclick="toggleCompareTruss()" id="compareTrussBtn" class="px-3.5 py-1.5 rounded-md border border-skyBorder bg-white text-xs font-medium text-skyDark hover:bg-skyDark hover:text-white transition">
+            Confronta i tre schemi
+          </button>
         </div>
-        <div class="bg-white border border-skyBorder rounded-lg p-6 space-y-2.5">
-          <span class="font-mono text-xs uppercase text-skyDark">Nuova estetica funzionale</span>
-          <h3 class="text-lg font-bold text-ink">La sincerità costruttiva</h3>
-          <p class="text-sm text-inkMuted leading-relaxed">
-            Ingegneri e teorici (come Henri Labrouste ed Eugène Viollet-le-Duc) videro nella struttura a vista una bellezza nuova e razionale: la forma nasce dalla funzione e dalla distribuzione degli sforzi, anticipando il Movimento Moderno.
-          </p>
+
+        <div id="trussSingleView" class="space-y-4">
+          <div class="flex flex-wrap gap-2">
+            <button onclick="selectTrussTab('warren')" id="ttab-warren" class="px-3.5 py-1.5 rounded-md text-xs font-medium bg-skyDark text-white">Warren</button>
+            <button onclick="selectTrussTab('pratt')" id="ttab-pratt" class="px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-skyBorder text-ink">Pratt</button>
+            <button onclick="selectTrussTab('howe')" id="ttab-howe" class="px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-skyBorder text-ink">Howe</button>
+          </div>
+          <div id="trussTabBody"></div>
         </div>
+
+        <div id="trussCompareView" class="hidden grid md:grid-cols-3 gap-4"></div>
       </div>
 
-      <!-- Approfondimento scritto da noi: il nostro punto di vista da 5ª liceo -->
-      <div class="bg-skySoft rounded-lg border border-skyBorder p-6 sm:p-7 space-y-6">
-        <div>
-          <p class="font-mono text-xs uppercase tracking-wide text-skyDark">Approfondimento di Storia dell'arte</p>
-          <h3 class="text-xl sm:text-2xl font-bold text-ink mt-0.5">Il ponte in ferro tra arte e scienza</h3>
-          <p class="text-xs sm:text-sm text-inkMuted mt-1 leading-relaxed">
-            Due brevi riflessioni su come i ponti metallici hanno cambiato il modo di vedere l'architettura, collegate a quello che abbiamo studiato in classe.
-          </p>
-        </div>
-
-        <div class="grid md:grid-cols-2 gap-5">
-          <!-- Testo 1 -->
-          <div class="bg-white border border-skyBorder rounded-lg p-5 space-y-3">
-            <div class="flex items-center justify-between gap-2 border-b border-skyBorder/70 pb-2">
-              <h4 class="font-semibold text-sm text-ink">1. Dagli ornamenti alla forma essenziale</h4>
-              <span class="font-mono text-[11px] text-skyDark bg-skySoft px-2 py-0.5 rounded">Testo semplice</span>
-            </div>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              Quando pensiamo a un "bel ponte", di solito immaginiamo un ponte antico in pietra, come quelli romani o medievali, con decorazioni e archi pieni. Per questo, nell'Ottocento, molte persone trovavano i ponti in ferro freddi e poco artistici: sembravano solo macchine per far passare i treni.
-            </p>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              Guardando bene strutture come l'<strong>Iron Bridge</strong> o il <strong>Ponte di San Michele</strong>, però, si capisce che anche loro hanno una loro bellezza. Non servono statue o rivestimenti in marmo: è proprio la rete di triangoli e di aste in metallo a creare un ritmo leggero che lascia passare la luce e permette di vedere il paesaggio dietro il ponte.
-            </p>
+      <!-- LABORATORIO 1 -->
+      <div class="bg-bgMain rounded-lg border border-skyBorder p-6 space-y-5">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <span class="font-mono text-[11px] uppercase text-skyDark font-semibold">Esercitazione 1</span>
+            <h3 class="text-xl font-bold text-ink mt-0.5">Come lavorano le aste di un traliccio Pratt</h3>
+            <p class="text-xs text-inkMuted mt-0.5">Clicca su una barra dello schema per vedere se lavora a trazione o a compressione.</p>
           </div>
-
-          <!-- Testo 2 -->
-          <div class="bg-white border border-skyBorder rounded-lg p-5 space-y-3">
-            <div class="flex items-center justify-between gap-2 border-b border-skyBorder/70 pb-2">
-              <h4 class="font-semibold text-sm text-ink">2. Perché oggi li consideriamo opere d'arte</h4>
-              <span class="font-mono text-[11px] text-skyDark bg-skySoft px-2 py-0.5 rounded">Testo semplice</span>
-            </div>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              Un altro aspetto interessante è che nei ponti a traliccio la forma non è scelta solo per gusto personale, ma nasce dalle leggi della fisica. Ogni asta è messa lì perché serve a reggere una forza precisa: alcune lavorano a compressione, altre a trazione.
-            </p>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              È un'idea che ritroviamo poi nell'architettura moderna del Novecento, quando gli architetti hanno iniziato a lasciare la struttura a vista invece di nasconderla. In pratica, con il <strong>Forth Bridge</strong> o l'<strong>Hell Gate</strong> non si separa più il lavoro dell'ingegnere da quello dell'artista: il calcolo diventa parte del disegno finale dell'opera.
-            </p>
+          <div class="flex flex-wrap gap-2">
+            <button id="labLoadCenter" onclick="setLab1Load('center')" class="px-3.5 py-1.5 rounded-md text-xs font-medium bg-skyDark text-white">Carico al centro</button>
+            <button id="labLoadSupport" onclick="setLab1Load('support')" class="px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-skyBorder text-ink">Carico vicino all'appoggio</button>
           </div>
         </div>
 
-        <!-- Box collegamenti rapidi per l'interrogazione -->
-        <div class="bg-white border border-skyBorder rounded-lg p-4 grid sm:grid-cols-3 gap-4 text-xs leading-relaxed">
-          <div>
-            <strong class="text-skyDark block mb-0.5">Bellezza e funzione</strong>
-            <span class="text-inkMuted">Non serve aggiungere decorazioni: la forma è bella perché è leggera, ordinata e funziona bene.</span>
+        <div class="grid lg:grid-cols-12 gap-5 items-center">
+          <div class="lg:col-span-4 bg-white p-4 rounded-lg border border-skyBorder space-y-2">
+            <div id="lab1Badge" class="inline-block font-mono text-[11px] font-medium px-2 py-0.5 rounded bg-skyLight text-skyDark">Seleziona un'asta</div>
+            <h4 id="lab1Title" class="font-semibold text-sm text-ink">Legenda</h4>
+            <p id="lab1Desc" class="text-xs text-inkMuted leading-relaxed">
+              Le aste in <strong class="text-compBlue">blu</strong> sono compresse (schiacciate), quelle in <strong class="text-tensRed">rosso</strong> sono tese (tirate). Clicca una barra qualsiasi nel disegno.
+            </p>
           </div>
-          <div>
-            <strong class="text-skyDark block mb-0.5">Dialogo con il paesaggio</strong>
-            <span class="text-inkMuted">Il traliccio è "aperto": a differenza di un muro di pietra, non chiude la vista sul fiume e sulle sponde.</span>
-          </div>
-          <div>
-            <strong class="text-skyDark block mb-0.5">Legame con il '900</strong>
-            <span class="text-inkMuted">L'idea della struttura in vista anticipa i grattacieli in acciaio e l'architettura contemporanea.</span>
+          <div class="lg:col-span-8 bg-white p-4 rounded-lg border border-skyBorder">
+            <svg id="lab1Svg" viewBox="0 0 600 210" class="w-full h-auto"></svg>
+            <div class="flex flex-wrap justify-center gap-5 mt-2.5 text-xs text-inkMuted">
+              <span class="flex items-center gap-1.5"><span class="w-3.5 h-1.5 rounded bg-tensRed inline-block"></span> trazione (tesa)</span>
+              <span class="flex items-center gap-1.5"><span class="w-3.5 h-1.5 rounded bg-compBlue inline-block"></span> compressione</span>
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-ink inline-block"></span> nodo</span>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Confronti rapidi scritti da studenti di 5ª liceo -->
-      <div class="bg-white rounded-lg border border-skyBorder p-6 sm:p-7 space-y-5">
+      <!-- LABORATORIO 2 -->
+      <div class="bg-bgMain rounded-lg border border-skyBorder p-6 space-y-5">
         <div>
-          <p class="font-mono text-xs uppercase tracking-wide text-skyDark">Confronti mirati</p>
-          <h3 class="text-xl font-bold text-ink mt-0.5">Ponti a traliccio, Torre Eiffel e Ponte di San Michele</h3>
+          <span class="font-mono text-[11px] uppercase text-skyDark font-semibold">Esercitazione 2</span>
+          <h3 class="text-xl font-bold text-ink mt-0.5">Geometria del traliccio (Pitagora e angolo θ)</h3>
+          <p class="text-xs text-inkMuted mt-0.5">Cambia l'altezza <em>h</em> lasciando fissa la base di 3 m per vedere come cambiano diagonale e inclinazione.</p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-5">
-          <!-- Confronto 1: Ponti a traliccio e Torre Eiffel -->
-          <div class="bg-bgMain border border-skyBorder rounded-lg p-5 space-y-2.5">
-            <div class="flex items-center justify-between gap-2 border-b border-skyBorder/70 pb-2">
-              <h4 class="font-semibold text-sm text-ink">Ponti a traliccio e Torre Eiffel</h4>
-              <span class="font-mono text-[11px] text-skyDark bg-skySoft px-2 py-0.5 rounded">Confronto 1</span>
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-5 space-y-3.5">
+            <div class="bg-white p-4 rounded-lg border border-skyBorder">
+              <div class="flex justify-between text-xs font-medium mb-2">
+                <label for="lab2Height">Altezza del traliccio h</label>
+                <span id="lab2HeightVal" class="font-mono text-skyDark font-semibold">4,0 m</span>
+              </div>
+              <input id="lab2Height" type="range" min="1.5" max="8.0" step="0.1" value="4.0" class="w-full cursor-pointer" />
             </div>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              La Torre Eiffel (1889) e i grandi ponti a traliccio usano la stessa idea di base: tante aste in metallo unite in triangoli e chiodate tra loro per restare leggere ma resistenti. La differenza principale è che il ponte serve per attraversare un fiume o una valle e regge carichi in movimento come i treni, mentre la torre si sviluppa tutta in altezza e deve resistere soprattutto alla spinta del vento.
-            </p>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              In entrambi i casi, però, la struttura non è nascosta sotto decorazioni: è proprio il reticolo metallico a vista che dà forma all'opera e, all'epoca, fece discutere chi vedeva nell'architettura solo pietra e stili del passato.
-            </p>
+
+            <div class="grid grid-cols-2 gap-3 font-mono">
+              <div class="bg-white p-3 rounded-lg border border-skyBorder">
+                <div id="lab2C" class="text-base font-bold text-compBlue">5,00 m</div>
+                <div class="text-[11px] text-inkMuted">c = √(3² + h²)</div>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-skyBorder">
+                <div id="lab2Theta" class="text-base font-bold text-ink">53,1°</div>
+                <div class="text-[11px] text-inkMuted">θ = arctan(h / 3)</div>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-skyBorder">
+                <div id="lab2Sin" class="text-sm font-bold text-tensRed">0,80</div>
+                <div class="text-[11px] text-inkMuted">sen θ = h / c</div>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-skyBorder">
+                <div id="lab2Cos" class="text-sm font-bold text-ink">0,60</div>
+                <div class="text-[11px] text-inkMuted">cos θ = 3 / c</div>
+              </div>
+            </div>
+            <div id="lab2Formula" class="font-mono text-[11px] bg-white p-3 rounded-lg border border-skyBorder text-inkMuted"></div>
           </div>
 
-          <!-- Confronto 2: Ponti a traliccio e Ponte di San Michele -->
-          <div class="bg-bgMain border border-skyBorder rounded-lg p-5 space-y-2.5">
-            <div class="flex items-center justify-between gap-2 border-b border-skyBorder/70 pb-2">
-              <h4 class="font-semibold text-sm text-ink">Tralicci e Ponte di San Michele</h4>
-              <span class="font-mono text-[11px] text-skyDark bg-skySoft px-2 py-0.5 rounded">Confronto 2</span>
+          <div class="lg:col-span-7 bg-white p-4 rounded-lg border border-skyBorder">
+            <svg id="lab2Svg" viewBox="0 0 420 270" class="w-full h-auto"></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- LABORATORIO 3 -->
+      <div class="bg-bgMain rounded-lg border border-skyBorder p-6 space-y-5">
+        <div>
+          <span class="font-mono text-[11px] uppercase text-skyDark font-semibold">Esercitazione 3</span>
+          <h3 class="text-xl font-bold text-ink mt-0.5">Equilibrio e reazioni sugli appoggi</h3>
+          <p class="text-xs text-inkMuted mt-0.5">Sposta il carico <em>P</em> lungo la campata: più si avvicina a un appoggio, più quell'appoggio sostiene peso.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-3.5">
+          <div class="bg-skyDark text-white p-4 rounded-lg">
+            <div class="font-mono text-base font-bold text-skyLight">ΣFx = 0</div>
+            <p class="text-xs text-white/80 mt-1">Le forze orizzontali si compensano (il ponte non scorre di lato).</p>
+          </div>
+          <div class="bg-skyDark text-white p-4 rounded-lg">
+            <div class="font-mono text-base font-bold text-skyLight">ΣFy = 0</div>
+            <p class="text-xs text-white/80 mt-1">Le reazioni verso l'alto bilanciano i carichi verso il basso.</p>
+          </div>
+          <div class="bg-skyDark text-white p-4 rounded-lg">
+            <div class="font-mono text-base font-bold text-skyLight">ΣM = 0</div>
+            <p class="text-xs text-white/80 mt-1">La somma dei momenti è zero (il ponte non ruota).</p>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-5 space-y-3.5">
+            <div class="bg-white p-4 rounded-lg border border-skyBorder space-y-3.5">
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <label for="lab3Load">Carico totale P</label>
+                  <span id="lab3LoadVal" class="font-mono text-skyDark font-semibold">100.000 N</span>
+                </div>
+                <input id="lab3Load" type="range" min="20000" max="200000" step="5000" value="100000" class="w-full cursor-pointer" />
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <label for="lab3Pos">Posizione lungo la campata</label>
+                  <span id="lab3PosVal" class="font-mono text-skyDark font-semibold">50%</span>
+                </div>
+                <input id="lab3Pos" type="range" min="0" max="100" step="1" value="50" class="w-full cursor-pointer" />
+              </div>
             </div>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              Il Ponte di San Michele a Paderno d'Adda (1889) è un ottimo esempio di come un ponte a traliccio possa unire tecnica e presenza nel paesaggio. A differenza di un ponte a travata orizzontale, qui il traliccio forma un grande arco che scavalca la gola dell'Adda e porta su due livelli diversi sia la strada sia la ferrovia.
-            </p>
-            <p class="text-sm text-inkMuted leading-relaxed">
-              Rispetto ai ponti in muratura tradizionali, che sembrano "chiudere" la valle con masse pesanti, la trama metallica del San Michele rimane traforata e slanciata: si vede che è una macchina strutturale moderna, ma riesce comunque a dialogare con la forra naturale.
-            </p>
+
+            <div class="grid grid-cols-2 gap-3 font-mono">
+              <div class="bg-white p-3 rounded-lg border border-skyBorder">
+                <div class="text-[11px] text-inkMuted">RA (appoggio sx)</div>
+                <div id="lab3RA" class="text-base font-bold text-compBlue mt-0.5">50.000 N</div>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-skyBorder">
+                <div class="text-[11px] text-inkMuted">RB (appoggio dx)</div>
+                <div id="lab3RB" class="text-base font-bold text-tensRed mt-0.5">50.000 N</div>
+              </div>
+            </div>
+            <div id="lab3Eq" class="font-mono text-[11px] bg-white p-3 rounded-lg border border-skyBorder text-inkMuted"></div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white p-4 rounded-lg border border-skyBorder">
+            <svg id="lab3Svg" viewBox="0 0 500 220" class="w-full h-auto"></svg>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-skyBorder space-y-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h4 class="text-sm font-semibold text-ink">Esempio svolto passo passo (carico al centro)</h4>
+            <button id="stepBtn" onclick="advanceCalcStep()" class="px-3.5 py-1.5 rounded-md bg-skyDark text-white text-xs font-medium hover:bg-skyAccent transition">
+              Mostra il passaggio successivo →
+            </button>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-3 text-xs">
+            <div id="cstep1" class="p-3.5 rounded-lg bg-white border border-skyBorder">
+              <span class="font-mono font-semibold text-skyDark">1 · Dati</span>
+              <p class="mt-1 text-inkMuted">P = 100.000 N al centro della campata (distanza L/2 da A e B).</p>
+            </div>
+            <div id="cstep2" class="p-3.5 rounded-lg bg-white border border-skyBorder opacity-35 transition-opacity">
+              <span class="font-mono font-semibold text-skyDark">2 · Equilibrio verticale</span>
+              <p class="mt-1 font-mono text-inkMuted">RA + RB = P = 100.000 N</p>
+            </div>
+            <div id="cstep3" class="p-3.5 rounded-lg bg-white border border-skyBorder opacity-35 transition-opacity">
+              <span class="font-mono font-semibold text-skyDark">3 · Simmetria</span>
+              <p class="mt-1 font-mono text-inkMuted">RA = RB = 50.000 N ciascuno</p>
+            </div>
           </div>
         </div>
       </div>
@@ -812,234 +874,340 @@
   </section>
 
   <!-- =========================================================
-9. FONTI (#fonti)
+       9. RIEPILOGO INTERDISCIPLINARE
   ========================================================== -->
-  <section id="fonti" class="py-14 sm:py-16 bg-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
-      <div>
-        <p class="font-mono text-xs uppercase tracking-wide text-skyDark mb-1">Approfondimenti e riferimenti</p>
-        <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Fonti e crediti</h2>
+  <section class="py-14 sm:py-16 bg-bgMain border-b border-skyBorder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="bg-white border border-skyBorder rounded-lg p-6 sm:p-7 space-y-4">
+        <div class="text-center">
+          <p class="font-mono text-xs uppercase tracking-wide text-skyDark">Conclusione</p>
+          <h3 class="text-xl sm:text-2xl font-bold text-ink mt-0.5">Le discipline collegate nel progetto</h3>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-xs text-center">
+          <div class="bg-skySoft p-3 rounded-md border border-skyBorder"><strong class="block text-ink">Storia</strong><span class="text-inkMuted">Rivoluzione industriale</span></div>
+          <div class="bg-skySoft p-3 rounded-md border border-skyBorder"><strong class="block text-ink">Storia dell'arte</strong><span class="text-inkMuted">Dibattito sul ferro</span></div>
+          <div class="bg-skySoft p-3 rounded-md border border-skyBorder"><strong class="block text-ink">Matematica</strong><span class="text-inkMuted">Triangoli e Pitagora</span></div>
+          <div class="bg-skySoft p-3 rounded-md border border-skyBorder"><strong class="block text-ink">Fisica</strong><span class="text-inkMuted">Forze ed equilibrio</span></div>
+          <div class="bg-skySoft p-3 rounded-md border border-skyBorder col-span-2 sm:col-span-1"><strong class="block text-ink">Ingegneria</strong><span class="text-inkMuted">Materiali e strutture</span></div>
+        </div>
+        <p class="text-sm text-inkMuted text-center max-w-3xl mx-auto leading-relaxed pt-1">
+          Studiare i ponti a traliccio permette di vedere come arte e scienza non siano mondi separati: una struttura metallica funziona grazie al calcolo fisico e matematico, ma nello stesso tempo definisce il paesaggio e il gusto architettonico del suo tempo.
+        </p>
       </div>
-      <ul class="grid sm:grid-cols-2 gap-4 text-sm text-inkMuted">
-        <li class="bg-bgMain border border-skyBorder rounded-lg p-4">
-          <strong class="text-ink block mb-1">Ironbridge Gorge Museums &amp; UNESCO</strong>
-          <span>Documentazione storica su The Iron Bridge (1779) nella valle del fiume Severn, Shropshire.</span>
-        </li>
-        <li class="bg-bgMain border border-skyBorder rounded-lg p-4">
-          <strong class="text-ink block mb-1">Historic American Engineering Record (HAER)</strong>
-          <span>Schede tecniche e rilievi sulle travature reticolari statunitensi, tra cui il Bollman Truss e l'Hell Gate Bridge (1916).</span>
-        </li>
-        <li class="bg-bgMain border border-skyBorder rounded-lg p-4">
-          <strong class="text-ink block mb-1">UNESCO World Heritage – The Forth Bridge</strong>
-          <span>Approfondimento sul ponte ferroviario a sbalzo sul Firth of Forth (1890), progettato da Benjamin Baker e John Fowler.</span>
-        </li>
-        <li class="bg-bgMain border border-skyBorder rounded-lg p-4">
-          <strong class="text-ink block mb-1">Storia dell'architettura e scienza delle costruzioni</strong>
-          <span>Testi di riferimento sull'evoluzione delle strutture reticolari, dal Ponte di San Michele a Paderno d'Adda (1889) all'estetica industriale.</span>
-        </li>
-      </ul>
     </div>
   </section>
 
   <!-- =========================================================
-SCRIPT INTERATTIVI
+       10. FONTI VERIFICATE E CREDITI (#fonti)
+  ========================================================== -->
+  <footer id="fonti" class="bg-white py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-8 text-xs text-inkMuted">
+      <div class="space-y-1.5">
+        <h3 class="text-sm font-bold text-ink mb-2.5">Fonti storiche e istituzionali</h3>
+        <p><strong class="text-ink">Iron Bridge (1779):</strong> English Heritage – Iron Bridge Gorge (Patrimonio UNESCO dal 1986).</p>
+        <p><strong class="text-ink">Bollman Truss (1852):</strong> Historic American Engineering Record (HAER), National Park Service.</p>
+        <p><strong class="text-ink">Ponte San Michele (1889):</strong> Enciclopedia Treccani / Archivio storico Ferrovie dello Stato.</p>
+        <p><strong class="text-ink">Forth Bridge (1890):</strong> UNESCO World Heritage Centre (iscritto nel 2015).</p>
+        <p><strong class="text-ink">Hell Gate Bridge (1916):</strong> American Society of Civil Engineers (ASCE) – Historic Civil Engineering Landmark.</p>
+      </div>
+
+      <div class="space-y-1.5">
+        <h3 class="text-sm font-bold text-ink mb-2.5">Bibliografia di riferimento</h3>
+        <ul class="list-disc list-inside space-y-1.5 leading-relaxed">
+          <li>G. Cricco, F. P. Di Teodoro, <em>Itinerario nell'arte</em>, Zanichelli (sezione architettura del ferro).</li>
+          <li>J. Ruskin, <em>Le sette lampade dell'architettura</em>, 1849.</li>
+          <li>E. Viollet-le-Duc, <em>Entretiens sur l'architecture</em>, 1863–1872.</li>
+          <li>Immagini: tutte distribuite con licenza libera da Wikimedia Commons.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-bold text-ink mb-2.5">Lavoro di gruppo</h3>
+        <div class="bg-bgMain rounded-lg border border-skyBorder p-4 space-y-1.5">
+          <p class="text-ink font-medium">Classe 5ª Liceo Scientifico – Scienze Applicate</p>
+          <p class="pt-1 border-t border-skyBorder">Berton Ilaria</p>
+          <p>Addondi Giacomo</p>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-10 pt-5 border-t border-skyBorder text-xs text-inkMuted text-center">
+      I ponti a traliccio metallico in Europa e negli Stati Uniti · Ricerca di Storia dell'arte
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       JAVASCRIPT VANILLA
   ========================================================== -->
   <script>
-    const bridgesData = [
+    // Mobile menu
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileNav').classList.toggle('hidden');
+    });
+
+    // Accordion
+    function toggleAccordion(btn) {
+      btn.closest('.accordion-item').classList.toggle('open');
+    }
+
+    // Ricerca rapida
+    document.getElementById('siteSearch').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const q = e.target.value.trim().toLowerCase();
+        if (!q) return;
+        const targets = [
+          { keys: ['basi', 'nodo', 'impalcato', 'trazione', 'compressione'], id: '#basi' },
+          { keys: ['iron', '1779', 'severn', 'ghisa'], id: '#scheda-ironbridge' },
+          { keys: ['bollman', '1852', 'baltimora'], id: '#scheda-bollman' },
+          { keys: ['san michele', 'paderno', 'adda', '1889'], id: '#scheda-sanmichele' },
+          { keys: ['forth', 'scozia', '1890', 'sbalzo', 'unesco'], id: '#scheda-forth' },
+          { keys: ['hell gate', 'new york', '1916'], id: '#scheda-hellgate' },
+          { keys: ['storia', 'hooke', 'acciaio', 'ferro'], id: '#storia' },
+          { keys: ['warren', 'pratt', 'howe', 'pitagora', 'traliccio', 'equilibrio'], id: '#funziona' },
+          { keys: ['ruskin', 'viollet', 'eiffel', 'arte', 'critica'], id: '#arte' },
+          { keys: ['fonti', 'crediti', 'bibliografia'], id: '#fonti' }
+        ];
+        const match = targets.find(t => t.keys.some(k => q.includes(k)));
+        if (match) {
+          document.querySelector(match.id)?.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
+
+    /* 1. TIMELINE */
+    const timelineBridges = [
       {
-        id: 'ironbridge',
         year: '1779',
         title: 'Iron Bridge, 1779',
-        shortTitle: 'Iron Bridge',
-        material: 'Ghisa fusa',
-        location: 'Coalbrookdale, fiume Severn (Regno Unito)',
-        shortDesc: 'Primo ponte realizzato unicamente con ghisa fusa in un unico arco. Si trova sul fiume Severn (Inghilterra).',
-        image: 'https://upload.wikimedia.org/wikipedia/commons/4/41/Ironbridge002.JPG',
-        fallback: 'https://placehold.co/800x500/EEF5FA/2C5E85?text=Iron+Bridge+1779',
-        hotspots: [
-          { x: 50, y: 58, label: 'Arco principale in ghisa', text: 'Cinque costoloni ad arco in ghisa fusa portano il peso verso le spalle in muratura.' },
-          { x: 50, y: 36, label: 'Impalcato', text: 'Piano stradale leggero sostenuto da anelli e montanti collegati all\'arco.' }
-        ],
-        accordions: [
-          { q: 'Perché è una svolta storica?', a: 'Dimostra che la ghisa prodotta con il coke può sostituire pietra e legname su una luce ampia senza pile in mezzo al fiume.' },
-          { q: 'Quale limite aveva la ghisa?', a: 'Resiste bene a compressione, ma è relativamente fragile a trazione e agli urti improvvisi.' }
-        ]
+        desc: 'Ghisa fusa in un unico arco. Coalbrookdale, sul fiume Severn (Inghilterra).',
+        href: '#scheda-ironbridge',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/4/41/Ironbridge002.JPG'
       },
       {
-        id: 'bollman',
         year: '1852',
-        title: 'Bollman Truss Bridge, 1852',
-        shortTitle: 'Bollman Truss',
-        material: 'Ferro battuto e ghisa',
-        location: 'Stati Uniti (prototipo sulla Baltimore & Ohio Railroad)',
-        shortDesc: 'Modulo ferroviario prefabbricato in ferro e ghisa, progettato per assemblaggi rapidi sulle linee ferroviarie.',
-        image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Bollman_Truss_Bridge_Savage_MD.jpg/1280px-Bollman_Truss_Bridge_Savage_MD.jpg',
-        fallback: 'https://placehold.co/800x500/EEF5FA/2C5E85?text=Bollman+Truss+1852',
-        hotspots: [
-          { x: 45, y: 45, label: 'Sistema a tiranti e montanti', text: 'Combina elementi compressi in ghisa con tiranti in ferro battuto per sostenere il binario.' },
-          { x: 75, y: 65, label: 'Appoggio terminale', text: 'Trasmette le reazioni verticali alle strutture di estremità.' }
-        ],
-        accordions: [
-          { q: 'Qual era il vantaggio per le ferrovie?', a: 'La prefabbricazione e la standardizzazione dei pezzi riducevano i tempi di posa e di sostituzione.' }
-        ]
+        title: 'Bollman Truss, 1852',
+        desc: 'Traliccio ferroviario standard in ferro e ghisa. Baltimora & Ohio (Stati Uniti).',
+        href: '#scheda-bollman',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/b/b9/Bollman-bridge-1.jpg'
       },
       {
-        id: 'sanmichele',
         year: '1889',
-        title: 'Ponte San Michele (Paderno d\'Adda), 1889',
-        shortTitle: 'San Michele',
-        material: 'Ferro / acciaio reticolare',
-        location: 'Paderno d\'Adda, fiume Adda (Italia)',
-        shortDesc: 'Grande arco a traliccio metallico a doppio piano: traffico stradale in alto e linea ferroviaria in basso.',
-        image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ponte_San_Michele_Paderno.jpg/1280px-Ponte_San_Michele_Paderno.jpg',
-        fallback: 'https://placehold.co/800x500/EEF5FA/2C5E85?text=San+Michele+1889',
-        hotspots: [
-          { x: 50, y: 65, label: 'Grande arco reticolare', text: 'La forma parabolica/ad arco riduce i momenti flettenti su una forra profonda e stretta.' },
-          { x: 50, y: 44, label: 'Doppio livello', text: 'Impalcato superiore stradale e impalcato inferiore ferroviario integrati nel traliccio.' }
-        ],
-        accordions: [
-          { q: 'Come collabora il traliccio ad arco?', a: 'L\'arco trasferisce gran parte del carico verso le imposte sulle sponde rocciose, mentre il traliccio irrigidisce la struttura.' }
-        ]
+        title: 'Ponte San Michele, 1889',
+        desc: 'Arco reticolare a doppio livello strada e ferrovia. Paderno d\'Adda (Italia).',
+        href: '#scheda-sanmichele',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Paderno_d%27Adda_-_Ponte_S._Stefano.jpg'
       },
       {
-        id: 'forth',
         year: '1890',
         title: 'Forth Bridge, 1890',
-        shortTitle: 'Forth Bridge',
-        material: 'Acciaio',
-        location: 'Firth of Forth, Scozia (Regno Unito)',
-        shortDesc: 'Imponente ponte ferroviario a sbalzo (cantilever) su tre grandi torri reticolari. Patrimonio UNESCO dal 2015.',
-        image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Forth_Bridge_2015.jpg/1280px-Forth_Bridge_2015.jpg',
-        fallback: 'https://placehold.co/800x500/EEF5FA/2C5E85?text=Forth+Bridge+1890',
-        hotspots: [
-          { x: 35, y: 45, label: 'Torre reticolare a sbalzo', text: 'Grandi puntoni inclinati in acciaio sopportano compressioni elevate.' },
-          { x: 55, y: 62, label: 'Campata sospesa centrale', text: 'Collega i bracci a sbalzo opposti completando l\'attraversamento.' }
-        ],
-        accordions: [
-          { q: 'Perché usare la schema cantilever?', a: 'Permette di costruire i bracci a sbalzo verso il largo senza dover realizzare centine o ponteggi temporanei nelle acque profonde.' }
-        ]
+        desc: 'Struttura a sbalzo bilanciato in acciaio. Scozia (Patrimonio UNESCO dal 2015).',
+        href: '#scheda-forth',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/e/e0/Forth_Bridge_2022.jpg'
       },
       {
-        id: 'hellgate',
         year: '1916',
         title: 'Hell Gate Bridge, 1916',
-        shortTitle: 'Hell Gate',
-        material: 'Acciaio',
-        location: 'New York, East River (Stati Uniti)',
-        shortDesc: 'Arco metallico a traliccio di grande luce con impalcato ferroviario sospeso tramite pendini.',
-        image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Hell_Gate_Bridge_from_Randall%27s_Island.jpg/1280px-Hell_Gate_Bridge_from_Randall%27s_Island.jpg',
-        fallback: 'https://placehold.co/800x500/EEF5FA/2C5E85?text=Hell+Gate+1916',
-        hotspots: [
-          { x: 50, y: 30, label: 'Arco superiore compresso', text: 'Il traliccio ad arco convoglia i pesanti carichi ferroviari verso le spinte laterali.' },
-          { x: 50, y: 68, label: 'Impalcato ferroviario', text: 'Sostenuto dai tiranti/pendini verticali collegati all\'arco.' }
-        ],
-        accordions: [
-          { q: 'Qual è la differenza rispetto a un arco con impalcato superiore?', a: 'Qui il piano ferroviario è ribassato e appeso all\'arco, permettendo una sagoma slanciata e un controllo efficace delle spinte.' }
-        ]
+        desc: 'Grande arco reticolare ferroviario in acciaio sull\'East River (New York).',
+        href: '#scheda-hellgate',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/Hell_Gate_Bridge_%2860275p%29.jpg'
       }
     ];
 
-    // Timeline & Miniature
-    const slider = document.getElementById('timelineSlider');
-    const tlYearBig = document.getElementById('tlYearBig');
-    const tlTitle = document.getElementById('tlTitle');
-    const tlDesc = document.getElementById('tlDesc');
-    const tlLink = document.getElementById('tlLink');
-    const photoGrid = document.getElementById('photoGrid');
-
-    function setTimelineIndex(idx) {
-      const i = Math.max(0, Math.min(bridgesData.length - 1, Number(idx)));
-      const b = bridgesData[i];
-      if (slider) slider.value = i;
-      if (tlYearBig) tlYearBig.textContent = b.year;
-      if (tlTitle) tlTitle.textContent = b.title;
-      if (tlDesc) tlDesc.textContent = b.shortDesc;
-      if (tlLink) {
-        tlLink.href = `#scheda-${b.id}`;
-        tlLink.textContent = `Vai alla scheda di ${b.shortTitle} →`;
-      }
-      document.querySelectorAll('[data-thumb-idx]').forEach((el) => {
-        const active = Number(el.dataset.thumbIdx) === i;
-        el.classList.toggle('ring-2', active);
-        el.classList.toggle('ring-skyAccent', active);
-      });
-    }
-
-    if (slider) {
-      slider.addEventListener('input', (e) => setTimelineIndex(e.target.value));
-    }
-
-    if (photoGrid) {
-      photoGrid.innerHTML = bridgesData.map((b, idx) => `
-        <button
-          type="button"
-          data-thumb-idx="${idx}"
-          onclick="setTimelineIndex(${idx})"
-          class="text-left bg-white rounded-lg border border-skyBorder p-2 hover:border-skyAccent transition shadow-xs ${idx === 0 ? 'ring-2 ring-skyAccent' : ''}"
-        >
-          <img
-            src="${b.image}"
-            alt="${b.title}"
-            class="w-full h-24 object-cover rounded mb-2"
-            onerror="this.src='${b.fallback}'"
-          />
-          <div class="font-mono text-[11px] text-skyDark font-semibold">${b.year}</div>
-          <div class="text-xs font-semibold text-ink truncate">${b.shortTitle}</div>
+    function renderPhotoGrid(activeIdx) {
+      document.getElementById('photoGrid').innerHTML = timelineBridges.map((b, i) => `
+        <button onclick="setTimelineIndex(${i})" class="group text-left rounded-lg overflow-hidden border transition bg-white ${
+          i === activeIdx ? 'border-skyDark ring-2 ring-skyAccent/30' : 'border-skyBorder hover:border-skyAccent'
+        }">
+          <div class="relative h-24 sm:h-28 overflow-hidden">
+            <img src="${b.img}" alt="${b.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              onerror="this.src='https://placehold.co/400x260/EEF5FA/2C5E85?text=${b.year}'" />
+            <span class="absolute top-1.5 left-1.5 font-mono text-[10px] font-semibold px-1.5 py-0.5 rounded bg-ink/80 text-white">${b.year}</span>
+          </div>
+          <div class="p-2 text-xs font-medium text-ink truncate">${b.title.split(',')[0]}</div>
         </button>
       `).join('');
     }
 
-    // Schede dei 5 ponti con hotspot e fisarmoniche
-    const cardsContainer = document.getElementById('bridgeCardsContainer');
-    if (cardsContainer) {
-      cardsContainer.innerHTML = bridgesData.map((b) => `
-        <article id="scheda-${b.id}" class="bridge-card bg-bgMain border border-skyBorder rounded-xl p-5 sm:p-7 space-y-6">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-skyBorder pb-4">
-            <div>
-              <span class="font-mono text-xs text-skyDark font-semibold">${b.year} · ${b.material}</span>
-              <h3 class="text-xl sm:text-2xl font-bold text-ink mt-0.5">${b.title}</h3>
-              <p class="text-xs sm:text-sm text-inkMuted mt-0.5">${b.location}</p>
-            </div>
-          </div>
+    function setTimelineIndex(idx) {
+      const b = timelineBridges[idx];
+      document.getElementById('timelineSlider').value = idx;
+      document.getElementById('tlYearBig').textContent = b.year;
+      document.getElementById('tlTitle').textContent = b.title;
+      document.getElementById('tlDesc').textContent = b.desc;
+      document.getElementById('tlLink').href = b.href;
+      renderPhotoGrid(idx);
+    }
+    document.getElementById('timelineSlider').addEventListener('input', (e) => {
+      setTimelineIndex(parseInt(e.target.value, 10));
+    });
 
-          <div class="grid lg:grid-cols-12 gap-6 items-start">
-            <div class="lg:col-span-6 space-y-3">
-              <div class="hotspot-container bg-white rounded-lg border border-skyBorder p-1.5">
-                <img
-                  src="${b.image}"
-                  alt="${b.title}"
-                  onerror="this.src='${b.fallback}'"
-                />
-                ${b.hotspots.map((h, hIdx) => `
-                  <button
-                    type="button"
-                    class="hotspot-btn"
-                    style="left: ${h.x}%; top: ${h.y}%;"
-                    aria-label="${h.label}"
-                    onclick="selectHotspot('${b.id}', ${hIdx}, this)"
-                  >+</button>
+    /* 2. SCHEDE DEI 5 PONTI */
+    const detailedBridges = [
+      {
+        id: 'scheda-ironbridge',
+        badge: '1779 · INGHILTERRA',
+        title: 'Iron Bridge (Coalbrookdale)',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/4/41/Ironbridge002.JPG',
+        credit: 'Foto: Wikimedia Commons',
+        hotspots: [
+          { x: '50%', y: '38%', label: 'Arco in ghisa', text: 'Cinque costoloni paralleli fusi in ghisa che lavorano quasi interamente a compressione.' },
+          { x: '26%', y: '56%', label: 'Giunti a incastro', text: 'Le parti metalliche sono unite con tecniche ispirate alla falegnameria tradizionale, senza bulloni moderni.' },
+          { x: '76%', y: '68%', label: 'Spalla in muratura', text: 'Assorbe le spinte laterali trasmesse dall\'arco verso le sponde del fiume Severn.' }
+        ],
+        meta: { Anno: '1779', Luogo: 'Coalbrookdale, UK', Funzione: 'Pedonale / Stradale', Materiale: 'Ghisa', Struttura: 'Arco', Luce: '30,5 m', Progettista: 'Abraham Darby III' },
+        accordions: [
+          { title: 'Contesto', text: 'È il primo grande ponte al mondo realizzato interamente in metallo, nato durante la prima rivoluzione industriale inglese.' },
+          { title: 'Struttura', text: 'L\'arco a tutto sesto sfrutta la grande resistenza a compressione della ghisa evitando sforzi di trazione.' },
+          { title: 'Aspetto visivo', text: 'Pur essendo in metallo, riprende ancora la forma semicircolare dei ponti classici in pietra.' }
+        ]
+      },
+      {
+        id: 'scheda-bollman',
+        badge: '1852 · STATI UNITI',
+        title: 'Bollman Truss (Savage, Maryland)',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/b/b9/Bollman-bridge-1.jpg',
+        credit: 'Foto: Wikimedia Commons',
+        hotspots: [
+          { x: '22%', y: '38%', label: 'Portale', text: 'Estremità verticale del ponte che irrigidisce il telaio e collega le aste principali.' },
+          { x: '52%', y: '56%', label: 'Aste diagonali', text: 'Barre in ferro battuto che lavorano a trazione e sostengono il piano ferroviario.' },
+          { x: '78%', y: '76%', label: 'Appoggio', text: 'Punto in cui tutto il carico del ponte viene scaricato sulla spalla in muratura.' }
+        ],
+        meta: { Anno: '1852', Luogo: 'Stati Uniti', Funzione: 'Ferrovia', Materiale: 'Ferro battuto e ghisa', Struttura: 'Traliccio', Committente: 'B&O Railroad', Progettista: 'Wendel Bollman' },
+        accordions: [
+          { title: 'Contesto', text: 'Con la crescita delle ferrovie americane serviva un ponte economico, montabile in fretta con pezzi standard prodotti in serie.' },
+          { title: 'Struttura', text: 'I montanti sono in ghisa (lavorano a compressione) e le diagonali in ferro battuto (lavorano a trazione).' },
+          { title: 'Innovazione', text: 'Utilizzo di elementi modulari prefabbricati, facili da trasportare e sostituire in caso di manutenzione.' }
+        ]
+      },
+      {
+        id: 'scheda-sanmichele',
+        badge: '1889 · ITALIA',
+        title: 'Ponte San Michele (Paderno d\'Adda)',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Paderno_d%27Adda_-_Ponte_S._Stefano.jpg',
+        credit: 'Foto: Wikimedia Commons',
+        hotspots: [
+          { x: '50%', y: '48%', label: 'Arco', text: 'Grande arco parabolico reticolare: raccoglie il peso e lo porta fino agli appoggi laterali.' },
+          { x: '34%', y: '27%', label: 'Doppio livello', text: 'Un solo ponte porta due livelli: la strada sopra e i binari della ferrovia sotto.' },
+          { x: '76%', y: '68%', label: 'Gola dell\'Adda', text: 'L\'arco scavalca la gola con una sola luce senza inserire pile intermedie nel fiume.' }
+        ],
+        meta: { Anno: '1889', Luogo: 'Paderno d\'Adda, Italia', Funzione: 'Strada e ferrovia', Materiale: 'Ferro / acciaio', Struttura: 'Arco reticolare', Luce: '150 m', Progettista: 'Enrico Röthlisberger' },
+        accordions: [
+          { title: 'Contesto', text: 'Realizzato per collegare rapidamente le due sponde dell\'Adda sia per il traffico stradale sia per quello ferroviario.' },
+          { title: 'Struttura', text: 'Grande arco parabolico a traliccio: le spinte scendono lungo i fianchi fino ai blocchi di ancoraggio nella roccia.' },
+          { title: 'Rapporto con il paesaggio', text: 'Essendo un reticolo leggero, l\'arco scavalca la gola lasciando intravedere il paesaggio retrostante.' }
+        ]
+      },
+      {
+        id: 'scheda-forth',
+        badge: '1890 · SCOZIA',
+        title: 'Forth Bridge',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/e/e0/Forth_Bridge_2022.jpg',
+        credit: 'Foto: Wikimedia Commons · UNESCO 2015',
+        hotspots: [
+          { x: '50%', y: '25%', label: 'Corrente superiore', text: 'Grandi tubi d\'acciaio superiori che lavorano principalmente a trazione nello sbalzo.' },
+          { x: '31%', y: '48%', label: 'Braccio a sbalzo', text: 'Due bracci opposti si compensano come una bilancia (ΣM = 0) sostenendo la campata centrale.' },
+          { x: '68%', y: '72%', label: 'Pila', text: 'Sostegno verticale che scarica tutto il peso verso il fondale del fiordo.' }
+        ],
+        meta: { Anno: '1890', Luogo: 'Scozia', Funzione: 'Ferrovia', Materiale: 'Acciaio', Struttura: 'Sbalzo (cantilever)', Riconoscimento: 'UNESCO 2015', Progettista: 'J. Fowler e B. Baker' },
+        accordions: [
+          { title: 'Sbalzo', text: 'Ogni pila regge due grandi bracci a sbalzo; tra un braccio e l\'altro è appoggiata una campata centrale sospesa.' },
+          { title: 'Equilibrio', text: 'I momenti generati dai due bracci opposti si bilanciano a vicenda attorno alla pila: ΣM = 0.' },
+          { title: 'Estetica', text: 'La verniciatura rosso ossido protegge l\'acciaio dalla salsedine; è Patrimonio Mondiale UNESCO dal 2015.' }
+        ]
+      },
+      {
+        id: 'scheda-hellgate',
+        badge: '1916 · STATI UNITI',
+        title: 'Hell Gate Bridge',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/Hell_Gate_Bridge_%2860275p%29.jpg',
+        credit: 'Foto: Wikimedia Commons',
+        hotspots: [
+          { x: '50%', y: '26%', label: 'Arco d\'acciaio', text: 'Elemento portante principale che lavora a compressione scaricando i carichi alle spalle.' },
+          { x: '42%', y: '53%', label: 'Pendini', text: 'Aste verticali in trazione che tengono sospeso il piano ferroviario sotto l\'arco.' },
+          { x: '84%', y: '58%', label: 'Spalla in muratura', text: 'Grande torre in pietra che contrasta la spinta orizzontale dell\'arco e definisce il profilo urbano.' }
+        ],
+        meta: { Anno: '1916', Luogo: 'East River, New York', Funzione: 'Ferrovia', Materiale: 'Acciaio', Struttura: 'Arco reticolare', Luce: '298 m', Progettista: 'Gustav Lindenthal' },
+        accordions: [
+          { title: 'Contesto', text: 'Costruito per collegare le linee ferroviarie del New England con New York attraverso l\'East River.' },
+          { title: 'Struttura', text: 'L\'arco lavora a compressione, mentre i pendini verticali lavorano a trazione reggendo i binari.' },
+          { title: 'Estetica', text: 'L\'arco in acciaio è affiancato da torri in muratura che uniscono il linguaggio classico a quello ingegneristico.' }
+        ]
+      }
+    ];
+
+    function showHotspotPanel(bridgeId, idx) {
+      const bridge = detailedBridges.find(b => b.id === bridgeId);
+      if (!bridge) return;
+      const h = bridge.hotspots[idx];
+      const container = document.getElementById(bridgeId);
+      container.querySelectorAll('.hotspot-btn').forEach((btn, i) => {
+        btn.classList.toggle('active', i === idx);
+      });
+      const panel = document.getElementById(`hs-panel-${bridgeId}`);
+      panel.innerHTML = `
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span class="font-mono text-[11px] font-semibold text-skyDark uppercase">${h.label}</span>
+            <p class="text-xs text-inkMuted mt-0.5 leading-relaxed">${h.text}</p>
+          </div>
+          <button type="button" onclick="clearHotspotPanel('${bridgeId}')" class="text-inkMuted hover:text-ink text-sm font-bold px-1" aria-label="Chiudi">×</button>
+        </div>
+      `;
+      panel.classList.remove('hidden');
+    }
+
+    function clearHotspotPanel(bridgeId) {
+      const container = document.getElementById(bridgeId);
+      container.querySelectorAll('.hotspot-btn').forEach(btn => btn.classList.remove('active'));
+      const panel = document.getElementById(`hs-panel-${bridgeId}`);
+      panel.classList.add('hidden');
+      panel.innerHTML = '';
+    }
+
+    function renderDetailedBridges() {
+      document.getElementById('bridgeCardsContainer').innerHTML = detailedBridges.map(b => `
+        <article id="${b.id}" class="bg-bgMain rounded-lg border border-skyBorder overflow-hidden">
+          <div class="grid lg:grid-cols-12">
+            <div class="lg:col-span-6 p-5 bg-skySoft flex flex-col justify-between gap-3">
+              <div class="hotspot-container">
+                <img src="${b.img}" alt="${b.title}"
+                  onerror="this.src='https://placehold.co/800x520/EEF5FA/2C5E85?text=${encodeURIComponent(b.title)}'" />
+                ${b.hotspots.map((h, i) => `
+                  <button type="button" class="hotspot-btn" style="left:${h.x}; top:${h.y};"
+                    title="${h.label}"
+                    onclick="showHotspotPanel('${b.id}', ${i})">+</button>
                 `).join('')}
               </div>
-              <div id="hotspot-detail-${b.id}" class="bg-white border border-skyBorder rounded-md p-3.5 text-xs sm:text-sm text-inkMuted">
-                <strong class="text-ink">Esplora i punti (+):</strong> clicca su un marcatore sull'immagine per leggere i dettagli strutturali.
-              </div>
+
+              <div id="hs-panel-${b.id}" class="hidden bg-white p-3 rounded-md border border-skyBorder"></div>
+
+              <p class="text-xs text-inkMuted flex justify-between items-center">
+                <span>${b.credit}</span>
+                <span class="font-medium text-skyDark">Clicca i + sulla foto</span>
+              </p>
             </div>
 
-            <div class="lg:col-span-6 space-y-4">
-              <p class="text-sm text-inkMuted leading-relaxed">${b.shortDesc}</p>
-              <div class="space-y-2.5">
-                ${b.accordions.map((acc) => `
-                  <div class="accordion-item bg-white border border-skyBorder rounded-lg overflow-hidden">
-                    <button
-                      type="button"
-                      onclick="toggleAccordion(this)"
-                      class="w-full px-4 py-3 text-left flex items-center justify-between gap-3 text-sm font-semibold text-ink hover:bg-skySoft/50 transition"
-                    >
-                      <span>${acc.q}</span>
-                      <span class="accordion-icon font-mono text-lg leading-none text-skyDark shrink-0">+</span>
+            <div class="lg:col-span-6 p-6 space-y-4">
+              <div>
+                <span class="font-mono text-xs text-skyDark font-medium">${b.badge}</span>
+                <h3 class="text-xl sm:text-2xl font-bold text-ink mt-0.5">${b.title}</h3>
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
+                ${Object.entries(b.meta).map(([k, v]) => `
+                  <div class="bg-white p-2.5 rounded-md border border-skyBorder">
+                    <span class="text-inkMuted block text-[11px]">${k}</span>
+                    <strong class="text-ink">${v}</strong>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="space-y-2 pt-1">
+                ${b.accordions.map(a => `
+                  <div class="accordion-item bg-white border border-skyBorder rounded-md">
+                    <button type="button" onclick="toggleAccordion(this)" class="w-full px-3.5 py-2.5 flex items-center justify-between text-left text-xs font-medium text-ink">
+                      <span>${a.title}</span>
+                      <span class="accordion-icon w-5 h-5 rounded bg-skyLight text-skyDark flex items-center justify-center text-sm leading-none">+</span>
                     </button>
-                    <div class="accordion-content text-xs sm:text-sm text-inkMuted leading-relaxed">
-                      ${acc.a}
+                    <div class="accordion-content">
+                      <p class="text-xs text-inkMuted leading-relaxed pt-1">${a.text}</p>
                     </div>
                   </div>
                 `).join('')}
@@ -1050,143 +1218,271 @@ SCRIPT INTERATTIVI
       `).join('');
     }
 
-    function selectHotspot(bridgeId, hIdx, btnEl) {
-      const bridge = bridgesData.find((item) => item.id === bridgeId);
-      if (!bridge || !bridge.hotspots[hIdx]) return;
-      const h = bridge.hotspots[hIdx];
-      const article = document.getElementById(`scheda-${bridgeId}`);
-      if (article) {
-        article.querySelectorAll('.hotspot-btn').forEach((el) => el.classList.remove('active'));
+    /* 3. TRALICCI: WARREN, PRATT, HOWE */
+    const trussDefs = {
+      warren: {
+        name: 'Warren',
+        text: 'Solo diagonali a zigzag: forma triangoli quasi equilateri senza montanti verticali.',
+        svg: `<svg viewBox="0 0 380 110" class="w-full h-auto bg-white rounded-md p-2 border border-skyBorder">
+          <line x1="20" y1="88" x2="360" y2="88" stroke="#1E293B" stroke-width="4"/>
+          <line x1="62" y1="22" x2="318" y2="22" stroke="#1E293B" stroke-width="4"/>
+          <polyline points="20,88 62,22 105,88 147,22 190,88 232,22 275,88 318,22 360,88" fill="none" stroke="#4A89B8" stroke-width="3"/>
+        </svg>`
+      },
+      pratt: {
+        name: 'Pratt',
+        text: 'Montanti verticali compressi (blu) e diagonali inclinate verso il centro tese (rosse).',
+        svg: `<svg viewBox="0 0 380 110" class="w-full h-auto bg-white rounded-md p-2 border border-skyBorder">
+          <line x1="20" y1="88" x2="360" y2="88" stroke="#1E293B" stroke-width="4"/>
+          <line x1="20" y1="22" x2="360" y2="22" stroke="#1E293B" stroke-width="4"/>
+          <g stroke="#2563EB" stroke-width="3">
+            <line x1="20" y1="22" x2="20" y2="88"/><line x1="88" y1="22" x2="88" y2="88"/>
+            <line x1="156" y1="22" x2="156" y2="88"/><line x1="224" y1="22" x2="224" y2="88"/>
+            <line x1="292" y1="22" x2="292" y2="88"/><line x1="360" y1="22" x2="360" y2="88"/>
+          </g>
+          <g stroke="#C84B31" stroke-width="2.5">
+            <line x1="20" y1="22" x2="88" y2="88"/><line x1="88" y1="22" x2="156" y2="88"/>
+            <line x1="224" y1="88" x2="292" y2="22"/><line x1="292" y1="88" x2="360" y2="22"/>
+          </g>
+        </svg>`
+      },
+      howe: {
+        name: 'Howe',
+        text: 'Diagonali inclinate verso gli appoggi compresse (blu) e montanti verticali tesi (rossi).',
+        svg: `<svg viewBox="0 0 380 110" class="w-full h-auto bg-white rounded-md p-2 border border-skyBorder">
+          <line x1="20" y1="88" x2="360" y2="88" stroke="#1E293B" stroke-width="4"/>
+          <line x1="20" y1="22" x2="360" y2="22" stroke="#1E293B" stroke-width="4"/>
+          <g stroke="#C84B31" stroke-width="2.5">
+            <line x1="20" y1="22" x2="20" y2="88"/><line x1="88" y1="22" x2="88" y2="88"/>
+            <line x1="156" y1="22" x2="156" y2="88"/><line x1="224" y1="22" x2="224" y2="88"/>
+            <line x1="292" y1="22" x2="292" y2="88"/><line x1="360" y1="22" x2="360" y2="88"/>
+          </g>
+          <g stroke="#2563EB" stroke-width="3">
+            <line x1="20" y1="88" x2="88" y2="22"/><line x1="88" y1="88" x2="156" y2="22"/>
+            <line x1="224" y1="22" x2="292" y2="88"/><line x1="292" y1="22" x2="360" y2="88"/>
+          </g>
+        </svg>`
       }
-      if (btnEl) btnEl.classList.add('active');
-      const box = document.getElementById(`hotspot-detail-${bridgeId}`);
-      if (box) {
-        box.innerHTML = `<strong class="text-skyDark">${h.label}:</strong> <span class="text-ink">${h.text}</span>`;
-      }
-    }
+    };
 
-    function toggleAccordion(btnEl) {
-      const item = btnEl.closest('.accordion-item');
-      if (item) item.classList.toggle('open');
-    }
-
-    // Simulatore interattivo del traliccio
-    const loadPosSlider = document.getElementById('loadPosSlider');
-    const loadMagSlider = document.getElementById('loadMagSlider');
-    const loadPosLabel = document.getElementById('loadPosLabel');
-    const loadMagLabel = document.getElementById('loadMagLabel');
-    const loadArrowGroup = document.getElementById('loadArrowGroup');
-    const loadArrowText = document.getElementById('loadArrowText');
-    const selectedMemberName = document.getElementById('selectedMemberName');
-    const selectedMemberState = document.getElementById('selectedMemberState');
-
-    let currentMemberId = 'm-top-1';
-
-    function updateTrussSim() {
-      const posPct = Number(loadPosSlider ? loadPosSlider.value : 50);
-      const magKn = Number(loadMagSlider ? loadMagSlider.value : 100);
-
-      if (loadPosLabel) {
-        loadPosLabel.textContent = posPct === 50 ? 'Centro campata (50%)' : `${posPct}% della luce`;
-      }
-      if (loadMagLabel) {
-        loadMagLabel.textContent = `${magKn} kN`;
-      }
-      if (loadArrowText) {
-        loadArrowText.textContent = `${magKn} kN`;
-      }
-
-      // Mappa posizione [15..85] su x [130..790]
-      const minX = 130;
-      const maxX = 790;
-      const xPos = minX + ((posPct - 15) / 70) * (maxX - minX);
-      if (loadArrowGroup) {
-        loadArrowGroup.setAttribute('transform', `translate(${xPos.toFixed(1)}, 0)`);
-      }
-
-      const factor = magKn / 100;
-      const bias = (posPct - 50) / 50; // -1 a sinistra, +1 a destra
-
-      // Aggiorna spessori/colori indicativi delle aste
-      const topIds = ['m-top-0', 'm-top-1', 'm-top-2', 'm-top-3'];
-      const botIds = ['m-bot-0', 'm-bot-1', 'm-bot-2', 'm-bot-3'];
-
-      topIds.forEach((id, idx) => {
-        const el = document.getElementById(id);
+    function selectTrussTab(key) {
+      const body = document.getElementById('trussTabBody');
+      if (!body) return;
+      ['warren', 'pratt', 'howe'].forEach(k => {
+        const el = document.getElementById('ttab-' + k);
         if (!el) return;
-        const sideFactor = idx < 2 ? (1 - bias * 0.35) : (1 + bias * 0.35);
-        const w = Math.max(3, Math.min(11, 6.5 * factor * sideFactor));
-        el.setAttribute('stroke', '#2563EB');
-        el.setAttribute('stroke-width', w.toFixed(1));
+        el.className = k === key
+          ? 'px-3.5 py-1.5 rounded-md text-xs font-medium bg-skyDark text-white'
+          : 'px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-skyBorder text-ink';
       });
-
-      botIds.forEach((id, idx) => {
-        const el = document.getElementById(id);
-        if (!el) return;
-        const sideFactor = idx < 2 ? (1 - bias * 0.35) : (1 + bias * 0.35);
-        const w = Math.max(3, Math.min(11, 6.5 * factor * sideFactor));
-        el.setAttribute('stroke', '#C84B31');
-        el.setAttribute('stroke-width', w.toFixed(1));
-      });
-
-      refreshSelectedMemberInfo(magKn, posPct);
+      const d = trussDefs[key];
+      body.innerHTML = `${d.svg}<p class="text-xs text-inkMuted mt-2.5"><strong class="text-ink">${d.name}:</strong> ${d.text}</p>`;
     }
 
-    function refreshSelectedMemberInfo(magKn = 100, posPct = 50) {
-      const el = document.getElementById(currentMemberId);
-      if (!el || !selectedMemberName || !selectedMemberState) return;
-      const name = el.dataset.name || 'Asta del traliccio';
-      const stroke = el.getAttribute('stroke');
-      const isComp = stroke === '#2563EB';
-      const rel = Math.round(magKn * (0.4 + Math.abs(posPct - 50) * 0.006));
-      selectedMemberName.textContent = name;
-      selectedMemberState.textContent = isComp
-        ? `Compressione indicativa: ~${rel} kN (blu · tendenza ad accorciarsi)`
-        : `Trazione indicativa: ~${rel} kN (rosso · tendenza ad allungarsi)`;
+    let isComparing = false;
+    function toggleCompareTruss() {
+      isComparing = !isComparing;
+      document.getElementById('trussSingleView').classList.toggle('hidden', isComparing);
+      const cmp = document.getElementById('trussCompareView');
+      cmp.classList.toggle('hidden', !isComparing);
+      document.getElementById('compareTrussBtn').textContent = isComparing ? 'Chiudi confronto' : 'Confronta i tre schemi';
+      if (isComparing) {
+        cmp.innerHTML = Object.values(trussDefs).map(d => `
+          <div class="bg-white p-3.5 rounded-lg border border-skyBorder space-y-2">
+            <h4 class="font-semibold text-sm text-ink">${d.name}</h4>
+            ${d.svg}
+            <p class="text-xs text-inkMuted">${d.text}</p>
+          </div>
+        `).join('');
+      }
     }
 
-    document.querySelectorAll('.truss-member').forEach((el) => {
-      el.addEventListener('click', () => {
-        currentMemberId = el.id;
-        refreshSelectedMemberInfo(
-          Number(loadMagSlider ? loadMagSlider.value : 100),
-          Number(loadPosSlider ? loadPosSlider.value : 50)
-        );
-      });
-    });
+    /* 4. LABORATORIO 1 */
+    let lab1Mode = 'center';
+    function setLab1Load(mode) {
+      lab1Mode = mode;
+      document.getElementById('labLoadCenter').className = mode === 'center' ? 'px-3.5 py-1.5 rounded-md text-xs font-medium bg-skyDark text-white' : 'px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-skyBorder text-ink';
+      document.getElementById('labLoadSupport').className = mode === 'support' ? 'px-3.5 py-1.5 rounded-md text-xs font-medium bg-skyDark text-white' : 'px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-skyBorder text-ink';
+      renderLab1Svg();
+    }
+    function clickMember(name, type, text) {
+      const badge = document.getElementById('lab1Badge');
+      badge.textContent = type === 'comp' ? 'COMPRESSIONE' : 'TRAZIONE';
+      badge.className = `inline-block font-mono text-[11px] font-medium px-2 py-0.5 rounded text-white ${type === 'comp' ? 'bg-compBlue' : 'bg-tensRed'}`;
+      document.getElementById('lab1Title').textContent = name;
+      document.getElementById('lab1Desc').textContent = text;
+    }
+    function renderLab1Svg() {
+      const loadX = lab1Mode === 'center' ? 300 : 120;
+      document.getElementById('lab1Svg').innerHTML = `
+        <polygon points="60,165 46,190 74,190" fill="#64748B"/>
+        <polygon points="540,165 526,190 554,190" fill="#64748B"/>
+        <line x1="120" y1="55" x2="480" y2="55" stroke="#2563EB" stroke-width="8" stroke-linecap="round" class="truss-member"
+          onclick="clickMember('Corrente superiore','comp','È compresso: il carico spinge verso il basso e schiaccia le aste superiori.')"/>
+        <line x1="60" y1="165" x2="540" y2="165" stroke="#C84B31" stroke-width="8" stroke-linecap="round" class="truss-member"
+          onclick="clickMember('Corrente inferiore','tens','È teso: il peso tende ad allungare la parte bassa del ponte come una corda.')"/>
+        <line x1="60" y1="165" x2="120" y2="55" stroke="#2563EB" stroke-width="6" class="truss-member"
+          onclick="clickMember('Diagonale esterna sx','comp','Scarica il peso sull\\'appoggio sinistro lavorando a compressione.')"/>
+        <line x1="540" y1="165" x2="480" y2="55" stroke="#2563EB" stroke-width="6" class="truss-member"
+          onclick="clickMember('Diagonale esterna dx','comp','Scarica il peso sull\\'appoggio destro lavorando a compressione.')"/>
+        <line x1="120" y1="55" x2="300" y2="165" stroke="#C84B31" stroke-width="5" class="truss-member"
+          onclick="clickMember('Diagonale interna sx','tens','È tirata verso il basso dal carico: lavora a trazione.')"/>
+        <line x1="480" y1="55" x2="300" y2="165" stroke="#C84B31" stroke-width="5" class="truss-member"
+          onclick="clickMember('Diagonale interna dx','tens','Equilibra il nodo centrale lavorando a trazione.')"/>
+        <line x1="300" y1="55" x2="300" y2="165" stroke="#C84B31" stroke-width="5" class="truss-member"
+          onclick="clickMember('Montante centrale','tens','Collega il nodo inferiore a quello superiore lavorando a trazione.')"/>
+        <g fill="#1E293B">
+          <circle cx="60" cy="165" r="5.5"/><circle cx="300" cy="165" r="5.5"/><circle cx="540" cy="165" r="5.5"/>
+          <circle cx="120" cy="55" r="5.5"/><circle cx="300" cy="55" r="5.5"/><circle cx="480" cy="55" r="5.5"/>
+        </g>
+        <line x1="${loadX}" y1="10" x2="${loadX}" y2="43" stroke="#1E293B" stroke-width="4"/>
+        <polygon points="${loadX},50 ${loadX-8},38 ${loadX+8},38" fill="#1E293B"/>
+        <text x="${loadX + 12}" y="22" font-family="JetBrains Mono" font-size="13" font-weight="bold" fill="#1E293B">P</text>
+      `;
+    }
 
-    if (loadPosSlider) loadPosSlider.addEventListener('input', updateTrussSim);
-    if (loadMagSlider) loadMagSlider.addEventListener('input', updateTrussSim);
-    updateTrussSim();
+    /* 5. LABORATORIO 2 */
+    function updateLab2() {
+      const h = parseFloat(document.getElementById('lab2Height').value);
+      const b = 3.0;
+      const c = Math.sqrt(b * b + h * h);
+      const deg = Math.atan(h / b) * (180 / Math.PI);
+      const sinT = h / c, cosT = b / c, tanT = h / b;
+      const f = (n, d = 2) => n.toFixed(d).replace('.', ',');
 
-    // Barra progresso lettura, menu mobile e ricerca rapida
-    const readProgress = document.getElementById('readProgress');
+      document.getElementById('lab2HeightVal').textContent = `${f(h, 1)} m`;
+      document.getElementById('lab2C').textContent = `${f(c)} m`;
+      document.getElementById('lab2Theta').textContent = `${f(deg, 1)}°`;
+      document.getElementById('lab2Sin').textContent = f(sinT);
+      document.getElementById('lab2Cos').textContent = f(cosT);
+      document.getElementById('lab2Formula').textContent = `tan θ = ${f(tanT)} · Pitagora: 3² + ${f(h, 1)}² = ${f(b*b + h*h)} → c = ${f(c)} m`;
+
+      const ox = 70, oy = 225, bw = 155, hh = Math.max(30, (h / 8.0) * 180);
+      document.getElementById('lab2Svg').innerHTML = `
+        <line x1="${ox}" y1="${oy}" x2="${ox + bw}" y2="${oy}" stroke="#2C5E85" stroke-width="5"/>
+        <line x1="${ox + bw}" y1="${oy}" x2="${ox + bw}" y2="${oy - hh}" stroke="#C84B31" stroke-width="5"/>
+        <line x1="${ox}" y1="${oy}" x2="${ox + bw}" y2="${oy - hh}" stroke="#2563EB" stroke-width="5"/>
+        <rect x="${ox + bw - 14}" y="${oy - 14}" width="14" height="14" fill="none" stroke="#64748B" stroke-width="1.5"/>
+        <text x="${ox + bw/2}" y="${oy + 22}" text-anchor="middle" font-family="JetBrains Mono" font-size="12" fill="#2C5E85">base = 3 m</text>
+        <text x="${ox + bw + 10}" y="${oy - hh/2}" font-family="JetBrains Mono" font-size="12" fill="#C84B31">h = ${f(h, 1)} m</text>
+        <text x="${ox + bw/2 - 22}" y="${oy - hh/2 - 12}" font-family="JetBrains Mono" font-size="12" fill="#2563EB">c = ${f(c)} m</text>
+        <text x="${ox + 28}" y="${oy - 10}" font-family="JetBrains Mono" font-size="12" font-weight="bold" fill="#1E293B">θ = ${f(deg, 1)}°</text>
+      `;
+    }
+    document.getElementById('lab2Height').addEventListener('input', updateLab2);
+
+    /* 6. LABORATORIO 3 */
+    const fmtN = (n) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' N';
+    function updateLab3() {
+      const P = parseInt(document.getElementById('lab3Load').value, 10);
+      const pct = parseInt(document.getElementById('lab3Pos').value, 10);
+      const r = pct / 100;
+      const RB = P * r;
+      const RA = P - RB;
+
+      document.getElementById('lab3LoadVal').textContent = fmtN(P);
+      document.getElementById('lab3PosVal').textContent = `${pct}%`;
+      document.getElementById('lab3RA').textContent = fmtN(RA);
+      document.getElementById('lab3RB').textContent = fmtN(RB);
+      document.getElementById('lab3Eq').textContent = `RA + RB = ${fmtN(P)} · ΣM(A) = 0 → RB · L − P · (${r.toFixed(2).replace('.', ',')} · L) = 0`;
+
+      const sx = 60, ex = 440, lx = sx + (ex - sx) * r;
+      const raH = 15 + (RA / P) * 45;
+      const rbH = 15 + (RB / P) * 45;
+      document.getElementById('lab3Svg').innerHTML = `
+        <rect x="${sx}" y="100" width="${ex - sx}" height="15" rx="3" fill="#4A89B8"/>
+        <polygon points="${sx},115 ${sx-11},135 ${sx+11},135" fill="#64748B"/>
+        <polygon points="${ex},115 ${ex-11},135 ${ex+11},135" fill="#64748B"/>
+        <line x1="${lx}" y1="26" x2="${lx}" y2="90" stroke="#1E293B" stroke-width="5"/>
+        <polygon points="${lx},98 ${lx-8},84 ${lx+8},84" fill="#1E293B"/>
+        <text x="${lx}" y="18" text-anchor="middle" font-family="JetBrains Mono" font-size="12" font-weight="bold" fill="#1E293B">P = ${fmtN(P)}</text>
+        <line x1="${sx}" y1="${140 + raH}" x2="${sx}" y2="146" stroke="#2563EB" stroke-width="5"/>
+        <polygon points="${sx},138 ${sx-7},150 ${sx+7},150" fill="#2563EB"/>
+        <text x="${sx}" y="${158 + raH}" text-anchor="middle" font-family="JetBrains Mono" font-size="11" font-weight="bold" fill="#2563EB">RA</text>
+        <line x1="${ex}" y1="${140 + rbH}" x2="${ex}" y2="146" stroke="#C84B31" stroke-width="5"/>
+        <polygon points="${ex},138 ${ex-7},150 ${ex+7},150" fill="#C84B31"/>
+        <text x="${ex}" y="${158 + rbH}" text-anchor="middle" font-family="JetBrains Mono" font-size="11" font-weight="bold" fill="#C84B31">RB</text>
+      `;
+    }
+    document.getElementById('lab3Load').addEventListener('input', updateLab3);
+    document.getElementById('lab3Pos').addEventListener('input', updateLab3);
+
+    /* Calcolo passo passo */
+    let stepIdx = 1;
+    function advanceCalcStep() {
+      stepIdx = stepIdx >= 3 ? 1 : stepIdx + 1;
+      document.getElementById('cstep2').classList.toggle('opacity-35', stepIdx < 2);
+      document.getElementById('cstep3').classList.toggle('opacity-35', stepIdx < 3);
+      document.getElementById('stepBtn').textContent = stepIdx === 3 ? 'Ricomincia ↺' : 'Mostra il passaggio successivo →';
+    }
+
+    /* Inizializzazione */
+    setTimelineIndex(0);
+    renderDetailedBridges();
+    selectTrussTab('warren');
+    renderLab1Svg();
+    updateLab2();
+    updateLab3();
+
+    /* 7. BARRA DI AVANZAMENTO LETTURA */
     window.addEventListener('scroll', () => {
-      if (!readProgress) return;
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
-      readProgress.style.width = `${pct}%`;
+      const h = document.documentElement;
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+      document.getElementById('readProgress').style.width = `${Math.min(100, Math.max(0, pct))}%`;
     });
 
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileNav = document.getElementById('mobileNav');
-    if (menuBtn && mobileNav) {
-      menuBtn.addEventListener('click', () => {
-        mobileNav.classList.toggle('hidden');
+    /* 8. SIMULATORE MATERIALI (Legge di Hooke) */
+    const matData = {
+      ghisa: { name: 'Ghisa', E: 100, limT: 180, limC: 600 },
+      ferro: { name: 'Ferro battuto', E: 190, limT: 260, limC: 260 },
+      acciaio: { name: 'Acciaio', E: 210, limT: 400, limC: 400 }
+    };
+    let activeMat = 'ghisa';
+    let matMode = 'trazione';
+
+    function setMatSim(key) {
+      activeMat = key;
+      ['ghisa', 'ferro', 'acciaio'].forEach(k => {
+        document.getElementById('mat-' + k).className = k === key
+          ? 'px-3 py-1 rounded text-xs font-medium bg-skyDark text-white'
+          : 'px-3 py-1 rounded text-xs font-medium bg-skySoft border border-skyBorder text-ink';
       });
+      updateMatSim();
     }
 
-    const siteSearch = document.getElementById('siteSearch');
-    if (siteSearch) {
-      siteSearch.addEventListener('input', (e) => {
-        const q = e.target.value.trim().toLowerCase();
-        document.querySelectorAll('.bridge-card').forEach((card) => {
-          const match = !q || card.textContent.toLowerCase().includes(q);
-          card.classList.toggle('hidden', !match);
-        });
-      });
+    function setMatMode(mode) {
+      matMode = mode;
+      document.getElementById('mmode-trazione').className = mode === 'trazione'
+        ? 'px-2.5 py-1 rounded text-[11px] font-medium bg-tensRed text-white'
+        : 'px-2.5 py-1 rounded text-[11px] font-medium bg-skySoft border border-skyBorder text-ink';
+      document.getElementById('mmode-compressione').className = mode === 'compressione'
+        ? 'px-2.5 py-1 rounded text-[11px] font-medium bg-compBlue text-white'
+        : 'px-2.5 py-1 rounded text-[11px] font-medium bg-skySoft border border-skyBorder text-ink';
+      updateMatSim();
     }
+
+    function updateMatSim() {
+      const fKn = parseInt(document.getElementById('matForce').value, 10);
+      const sigma = fKn / 10; // MPa su sezione 0.01 m²
+      const m = matData[activeMat];
+      const epsPct = (sigma / (m.E * 1000)) * 100;
+      const limit = matMode === 'trazione' ? m.limT : m.limC;
+
+      document.getElementById('matForceVal').textContent = `${fKn} kN`;
+      document.getElementById('matSigma').textContent = `${sigma.toFixed(1).replace('.', ',')} MPa`;
+      document.getElementById('matEps').textContent = `${epsPct.toFixed(3).replace('.', ',')}%`;
+
+      const status = document.getElementById('matStatus');
+      if (sigma > limit) {
+        status.textContent = `Rottura / snervamento! (${m.name} in ${matMode})`;
+        status.className = 'pt-1 font-medium text-tensRed';
+      } else {
+        status.textContent = `Comportamento elastico sicuro (${m.name} in ${matMode})`;
+        status.className = 'pt-1 font-medium text-emerald-700';
+      }
+    }
+    document.getElementById('matForce').addEventListener('input', updateMatSim);
+    updateMatSim();
   </script>
 </body>
 </html>
